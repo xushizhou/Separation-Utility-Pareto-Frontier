@@ -36,3 +36,21 @@ bash scripts/reproduce_from_results.sh
 The script writes the PDF panels and LaTeX tables to `reproduction/paper_files/revisions/` and checks the numerical outputs against 32 reference files. A successful run reports `32/32 files match expected/`.
 
 For dataset preparation, retraining a single COMPAS fold, and running the full experiments, see the [reproduction guide](reproduction/README.md).
+
+## Citation
+
+Xu, Shizhou. “Separation-Utility Pareto Frontier: An Information-Theoretic Characterization.” Accepted for publication in *Transactions on Machine Learning Research*. [arXiv:2602.04408 (2026)](https://doi.org/10.48550/arXiv.2602.04408).
+
+```bibtex
+@misc{xu2026separation,
+  author        = {Xu, Shizhou},
+  title         = {Separation-Utility {Pareto} Frontier: An Information-Theoretic Characterization},
+  year          = {2026},
+  eprint        = {2602.04408},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2602.04408},
+  url           = {https://arxiv.org/abs/2602.04408},
+  note          = {Accepted for publication in Transactions on Machine Learning Research}
+}
+```
