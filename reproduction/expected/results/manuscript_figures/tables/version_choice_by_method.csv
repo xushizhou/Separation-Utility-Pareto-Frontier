@@ -1,0 +1,5 @@
+family,author_win_rate,comparisons,chosen
+FR-Train,0.515625,192,author
+FairDRO,0.4431818181818182,264,adaptation
+FairDummy,0.23177083333333334,192,adaptation
+InfoFair,0.115,300,adaptation

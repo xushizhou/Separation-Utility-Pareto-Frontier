@@ -1,0 +1,19 @@
+method,Adult,COMPAS,Bank,CelebA,ACS,ACS-large
+Adversarial,"separation adversary D(h, Y) + shared ERM-Deep ([Z|X]) fit (lambda = 0)","separation adversary D(h, Y) + shared ERM-Deep ([Z|X]) fit (lambda = 0)","separation adversary D(h, Y) + shared ERM-Deep ([Z|X]) fit (lambda = 0)","separation adversary D(h, Y) + shared ERM-Deep ([Z|X]) fit (lambda = 0)","separation adversary D(h, Y) + shared ERM-Deep ([Z|X]) fit (lambda = 0)",Adversarial dependence-estimate arm est32768 + shared ERM-Deep ([Z|X]) fit (lambda = 0)
+CMI,core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),CMI penalty arm est32768 + shared ERM-Deep ([Z|X]) fit (lambda = 0)
+ERM-Deep (X),core,core,core,core,core,core
+ERM-Deep ([Z|X]),core,core,core,core,core,core
+ExpGrad,core,core,core,core,,
+ExpGrad (soft mixture),ExpGrad soft mixture,ExpGrad soft mixture,ExpGrad soft mixture,ExpGrad soft mixture,,
+FERMI,released-code rebuild + shared ERM-Deep ([Z|X]) fit (lambda = 0),released-code rebuild + shared ERM-Deep ([Z|X]) fit (lambda = 0),released-code rebuild + shared ERM-Deep ([Z|X]) fit (lambda = 0),released-code rebuild + shared ERM-Deep ([Z|X]) fit (lambda = 0),released-code rebuild + shared ERM-Deep ([Z|X]) fit (lambda = 0),released-code rebuild + shared ERM-Deep ([Z|X]) fit (lambda = 0)
+FR-Train,core + det. rows: lambda_det fix + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + det. rows: lambda_det fix + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + det. rows: lambda_det fix + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + det. rows: lambda_det fix + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),FR-Train dependence-estimate arm est32768 + shared ERM-Deep ([Z|X]) fit (lambda = 0)
+FR-Train EO+robust [adaptation],retrained (audit fix),retrained (audit fix),retrained (audit fix),retrained (audit fix),,
+FairDRO,core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0)
+FairDRO (author-code port),retrained (audit fix),retrained (audit fix),retrained (audit fix),retrained (audit fix),retrained (audit fix),retrained (audit fix)
+FairDummy,core + det. rows: lambda_det fix,core + det. rows: lambda_det fix,core + det. rows: lambda_det fix,core + det. rows: lambda_det fix,,
+FairDummy (author-code port),core,core,core,core,,
+FairProjection,released-code rebuild,released-code rebuild,released-code rebuild,released-code rebuild,released-code rebuild,released-code rebuild
+InfoFair,core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0),core + shared ERM-Deep ([Z|X]) fit (lambda = 0)
+InfoFair EO (author-code adaptation),core + det. rows: lambda_det fix,core + det. rows: lambda_det fix,core + det. rows: lambda_det fix,core + det. rows: lambda_det fix,core,core
+ThresholdOptimizer,core,core,core,core,,
+Uniform random,,,,,core,core

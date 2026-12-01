@@ -1,0 +1,18 @@
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Dataset & Policy & $n_{\rm test}$ & Points & Raw CMI & $\widehat b/n$ & Half-sample & Hard-count & $\widehat b/(n\widehat I_{\rm raw})$ & $\widehat I_{\rm bc}<0$ & Screen \\
+ & & & & \multicolumn{4}{c}{(median, $10^{-4}$ nats)} & median & & pass \\
+\midrule
+COMPAS & D & 1{,}056 & 37 & 11.34 & 9.47 & 9.42 & 9.47 & 84\% & 41\% & 100\% \\
+COMPAS & R & 1{,}056 & 45 & 7.04 & 1.04 & 1.01 & 9.47 & 16\% & 9\% & 100\% \\
+Adult & D & 6{,}513 & 50 & 1.50 & 1.54 & 1.54 & 1.54 & 94\% & 48\% & 100\% \\
+Adult & R & 6{,}513 & 50 & 2.90 & 0.25 & 0.26 & 1.54 & 11\% & 22\% & 100\% \\
+Bank & D & 9{,}042 & 54 & 4.39 & 1.11 & 1.07 & 1.11 & 25\% & 9\% & 100\% \\
+Bank & R & 9{,}042 & 47 & 5.13 & 0.24 & 0.24 & 1.11 & 4\% & 4\% & 98\% \\
+CelebA & D & 40{,}520 & 23 & 6.65 & 0.25 & 0.24 & 0.25 & 4\% & 4\% & 100\% \\
+CelebA & R & 40{,}520 & 32 & 7.34 & 0.10 & 0.10 & 0.25 & 1\% & 0\% & 100\% \\
+ACSOccupation & D & 515 & 6 & 8.36 & 0.00 & 0.03 & 29485.96 & 0\% & 0\% & 0\% \\
+ACSOccupation & R & 515 & 13 & 7.70 & 1.86 & 2.05 & 29514.56 & 24\% & 0\% & 0\% \\
+ACSOccupation-Large & R & 115{,}198 & 7 & 9.11 & 1.94 & 1.99 & 131.95 & 21\% & 0\% & 0\% \\
+\bottomrule
+\end{tabular}

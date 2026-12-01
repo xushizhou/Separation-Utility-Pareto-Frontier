@@ -1,0 +1,35 @@
+\sx{
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llccl}
+\hline
+Method & Dataset & Randomized & Deterministic & Shown in main figures \\
+\hline
+FR-Train & Adult & 0.52 & 0.69 & FR-Train \\
+FR-Train & Bank & 0.20 & 0.76 & FR-Train \\
+FR-Train & COMPAS & 0.40 & 0.78 & FR-Train \\
+FR-Train & CelebA & 0.50 & 0.21 & FR-Train \\
+FairDRO & ACSOccupation & 0.90 & 0.00 & FairDRO \\
+FairDRO & ACSOccupation-Large & 1.00 & 1.00 & FairDRO \\
+FairDRO & Adult & 0.80 & 0.24 & FairDRO \\
+FairDRO & Bank & 0.80 & 0.12 & FairDRO \\
+FairDRO & COMPAS & 0.00 & 0.20 & FairDRO \\
+FairDRO & CelebA & 0.40 & 0.48 & FairDRO \\
+FairDummy & Adult & 0.00 & 0.70 & FairDummy \\
+FairDummy & Bank & 0.04 & 0.84 & FairDummy \\
+FairDummy & COMPAS & 0.00 & 0.04 & FairDummy \\
+FairDummy & CelebA & 0.12 & 0.06 & FairDummy \\
+InfoFair & ACSOccupation & 0.28 & 0.12 & InfoFair \\
+InfoFair & ACSOccupation-Large & 0.00 & 0.66 & InfoFair \\
+InfoFair & Adult & 0.00 & 0.00 & InfoFair \\
+InfoFair & Bank & 0.00 & 0.00 & InfoFair \\
+InfoFair & COMPAS & 0.00 & 0.02 & InfoFair \\
+InfoFair & CelebA & 0.06 & 0.24 & InfoFair \\
+\hline
+\end{tabular}
+\caption{Share of validation comparisons won by the author-code version against our adaptation (same fold, policy and raw-CMI budget; ties count one half). The choice uses validation data only.}
+\label{tab:version_choice}
+\end{table}
+
+}

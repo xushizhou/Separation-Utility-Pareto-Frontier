@@ -1,0 +1,1057 @@
+row,race,age_cat,c_charge_degree,priors_count,is_recid
+0,African-American,25 to 45,F,More than 3,1
+1,African-American,Greater than 45,M,More than 3,0
+2,African-American,Less than 25,F,1 to 3,1
+3,Caucasian,Less than 25,M,1 to 3,1
+4,Caucasian,Less than 25,M,More than 3,0
+5,African-American,25 to 45,M,1 to 3,1
+6,Caucasian,Less than 25,F,More than 3,1
+7,African-American,25 to 45,M,More than 3,0
+8,Caucasian,25 to 45,F,1 to 3,1
+9,African-American,25 to 45,F,More than 3,1
+10,Caucasian,25 to 45,F,More than 3,1
+11,African-American,25 to 45,F,More than 3,1
+12,African-American,Greater than 45,F,1 to 3,0
+13,African-American,25 to 45,F,More than 3,1
+14,African-American,Less than 25,F,0,1
+15,African-American,Greater than 45,F,More than 3,0
+16,Caucasian,Greater than 45,M,1 to 3,0
+17,Caucasian,25 to 45,F,0,0
+18,African-American,25 to 45,F,More than 3,1
+19,Caucasian,25 to 45,F,1 to 3,1
+20,African-American,25 to 45,F,1 to 3,1
+21,African-American,Less than 25,F,More than 3,1
+22,Caucasian,Less than 25,F,1 to 3,1
+23,African-American,25 to 45,M,0,0
+24,Caucasian,Less than 25,F,1 to 3,1
+25,African-American,25 to 45,M,More than 3,1
+26,Caucasian,25 to 45,F,More than 3,1
+27,Caucasian,25 to 45,M,0,1
+28,Caucasian,Greater than 45,M,0,1
+29,Caucasian,25 to 45,M,More than 3,1
+30,Caucasian,25 to 45,F,0,0
+31,African-American,25 to 45,F,1 to 3,1
+32,Caucasian,Greater than 45,M,1 to 3,0
+33,Caucasian,25 to 45,F,0,0
+34,Caucasian,Less than 25,F,0,1
+35,African-American,Less than 25,F,1 to 3,1
+36,African-American,Greater than 45,F,1 to 3,0
+37,African-American,25 to 45,F,More than 3,1
+38,Caucasian,25 to 45,F,0,1
+39,African-American,Greater than 45,F,More than 3,1
+40,Caucasian,25 to 45,M,0,0
+41,Caucasian,25 to 45,M,0,0
+42,African-American,Greater than 45,M,0,0
+43,Caucasian,Less than 25,M,1 to 3,0
+44,Caucasian,25 to 45,F,1 to 3,1
+45,African-American,25 to 45,M,1 to 3,0
+46,African-American,25 to 45,F,More than 3,1
+47,Caucasian,25 to 45,F,1 to 3,1
+48,African-American,Less than 25,M,More than 3,1
+49,African-American,Less than 25,F,1 to 3,0
+50,African-American,Less than 25,F,0,1
+51,African-American,Less than 25,F,1 to 3,1
+52,African-American,25 to 45,M,1 to 3,1
+53,African-American,Less than 25,F,0,1
+54,Caucasian,Less than 25,F,More than 3,1
+55,Caucasian,25 to 45,F,0,0
+56,African-American,Less than 25,F,1 to 3,1
+57,African-American,25 to 45,F,1 to 3,1
+58,Caucasian,Greater than 45,M,0,0
+59,African-American,25 to 45,F,More than 3,1
+60,African-American,25 to 45,F,1 to 3,0
+61,African-American,25 to 45,F,More than 3,1
+62,African-American,Less than 25,F,1 to 3,0
+63,Caucasian,Greater than 45,F,More than 3,1
+64,Caucasian,25 to 45,F,1 to 3,1
+65,African-American,25 to 45,F,1 to 3,0
+66,African-American,25 to 45,F,1 to 3,1
+67,African-American,Less than 25,F,1 to 3,1
+68,Caucasian,Less than 25,M,More than 3,1
+69,Caucasian,Less than 25,F,0,1
+70,Caucasian,Less than 25,F,1 to 3,0
+71,African-American,25 to 45,M,1 to 3,1
+72,African-American,25 to 45,M,More than 3,1
+73,African-American,25 to 45,F,0,0
+74,Caucasian,25 to 45,M,1 to 3,0
+75,Caucasian,25 to 45,M,1 to 3,0
+76,Caucasian,25 to 45,M,0,0
+77,Caucasian,Less than 25,F,1 to 3,1
+78,African-American,Less than 25,F,More than 3,1
+79,African-American,Less than 25,F,1 to 3,1
+80,African-American,25 to 45,F,0,0
+81,African-American,25 to 45,F,More than 3,1
+82,African-American,25 to 45,F,More than 3,1
+83,Caucasian,Greater than 45,F,1 to 3,1
+84,Caucasian,Less than 25,M,1 to 3,0
+85,Caucasian,Greater than 45,F,1 to 3,1
+86,African-American,25 to 45,M,1 to 3,1
+87,African-American,Less than 25,M,0,1
+88,Caucasian,Greater than 45,M,0,0
+89,Caucasian,Less than 25,F,0,0
+90,African-American,Less than 25,F,1 to 3,1
+91,African-American,25 to 45,F,0,0
+92,African-American,Less than 25,M,0,1
+93,African-American,25 to 45,F,More than 3,0
+94,Caucasian,Greater than 45,M,1 to 3,1
+95,African-American,25 to 45,F,More than 3,1
+96,African-American,25 to 45,M,1 to 3,1
+97,Caucasian,25 to 45,F,1 to 3,0
+98,African-American,Less than 25,F,0,0
+99,African-American,25 to 45,F,More than 3,0
+100,African-American,25 to 45,M,More than 3,1
+101,Caucasian,Greater than 45,M,1 to 3,1
+102,African-American,25 to 45,F,More than 3,1
+103,Caucasian,Greater than 45,M,More than 3,0
+104,African-American,25 to 45,F,More than 3,0
+105,African-American,25 to 45,F,1 to 3,0
+106,African-American,Greater than 45,F,More than 3,1
+107,African-American,Less than 25,F,1 to 3,1
+108,African-American,25 to 45,F,More than 3,1
+109,Caucasian,Greater than 45,F,1 to 3,0
+110,African-American,25 to 45,F,More than 3,0
+111,Caucasian,Less than 25,M,More than 3,1
+112,African-American,25 to 45,F,More than 3,1
+113,Caucasian,Greater than 45,M,0,0
+114,African-American,25 to 45,M,More than 3,1
+115,African-American,25 to 45,M,1 to 3,0
+116,African-American,25 to 45,F,1 to 3,1
+117,African-American,Greater than 45,F,0,1
+118,Caucasian,25 to 45,M,0,1
+119,African-American,Less than 25,F,1 to 3,1
+120,Caucasian,Greater than 45,F,More than 3,1
+121,African-American,Less than 25,F,1 to 3,0
+122,Caucasian,Greater than 45,F,More than 3,1
+123,African-American,25 to 45,F,More than 3,1
+124,African-American,25 to 45,F,1 to 3,0
+125,African-American,Less than 25,F,0,0
+126,Caucasian,25 to 45,M,0,0
+127,Caucasian,25 to 45,M,More than 3,1
+128,African-American,25 to 45,F,0,0
+129,Caucasian,Greater than 45,M,1 to 3,0
+130,African-American,25 to 45,F,More than 3,1
+131,African-American,25 to 45,F,More than 3,1
+132,African-American,25 to 45,M,More than 3,1
+133,African-American,25 to 45,F,More than 3,1
+134,Caucasian,25 to 45,F,More than 3,1
+135,African-American,Greater than 45,M,0,0
+136,African-American,25 to 45,M,More than 3,1
+137,Caucasian,Greater than 45,M,0,0
+138,Caucasian,25 to 45,F,0,1
+139,African-American,25 to 45,M,1 to 3,1
+140,African-American,25 to 45,F,1 to 3,1
+141,Caucasian,25 to 45,M,0,0
+142,Caucasian,Greater than 45,F,1 to 3,0
+143,Caucasian,Less than 25,M,0,1
+144,Caucasian,25 to 45,F,1 to 3,0
+145,Caucasian,25 to 45,M,1 to 3,0
+146,Caucasian,Less than 25,F,0,1
+147,African-American,Greater than 45,F,More than 3,0
+148,African-American,25 to 45,M,0,0
+149,Caucasian,25 to 45,F,0,0
+150,Caucasian,25 to 45,M,0,0
+151,African-American,25 to 45,F,More than 3,0
+152,Caucasian,Greater than 45,M,0,0
+153,African-American,Greater than 45,M,0,0
+154,Caucasian,Greater than 45,M,0,0
+155,Caucasian,25 to 45,F,More than 3,1
+156,African-American,25 to 45,M,1 to 3,1
+157,Caucasian,25 to 45,F,0,0
+158,African-American,25 to 45,F,0,0
+159,African-American,25 to 45,M,1 to 3,0
+160,Caucasian,Greater than 45,F,More than 3,1
+161,African-American,25 to 45,F,More than 3,1
+162,African-American,Less than 25,F,0,0
+163,African-American,Less than 25,F,1 to 3,1
+164,African-American,25 to 45,F,More than 3,1
+165,African-American,25 to 45,M,1 to 3,0
+166,Caucasian,Greater than 45,M,0,0
+167,African-American,25 to 45,F,0,0
+168,Caucasian,25 to 45,F,1 to 3,1
+169,Caucasian,25 to 45,F,More than 3,1
+170,African-American,25 to 45,F,More than 3,1
+171,African-American,Greater than 45,F,More than 3,1
+172,African-American,25 to 45,F,More than 3,0
+173,African-American,25 to 45,F,1 to 3,0
+174,Caucasian,25 to 45,F,More than 3,1
+175,African-American,Greater than 45,F,More than 3,1
+176,Caucasian,25 to 45,F,0,0
+177,Caucasian,25 to 45,M,1 to 3,1
+178,African-American,Less than 25,F,1 to 3,1
+179,Caucasian,Greater than 45,M,1 to 3,0
+180,African-American,25 to 45,M,0,0
+181,African-American,25 to 45,M,1 to 3,0
+182,African-American,Less than 25,F,1 to 3,1
+183,African-American,Less than 25,F,1 to 3,1
+184,African-American,Less than 25,F,1 to 3,1
+185,African-American,Less than 25,F,1 to 3,1
+186,African-American,Greater than 45,F,More than 3,0
+187,African-American,Greater than 45,M,0,0
+188,African-American,25 to 45,M,More than 3,1
+189,Caucasian,25 to 45,M,0,1
+190,African-American,Greater than 45,F,More than 3,0
+191,African-American,25 to 45,F,1 to 3,0
+192,African-American,25 to 45,F,0,0
+193,Caucasian,Greater than 45,F,More than 3,1
+194,African-American,25 to 45,F,1 to 3,1
+195,African-American,Less than 25,F,1 to 3,1
+196,Caucasian,25 to 45,F,1 to 3,0
+197,African-American,25 to 45,F,More than 3,0
+198,African-American,Less than 25,F,0,1
+199,Caucasian,Less than 25,M,0,0
+200,African-American,25 to 45,M,1 to 3,0
+201,African-American,Less than 25,F,0,0
+202,African-American,Less than 25,M,More than 3,0
+203,African-American,25 to 45,F,0,1
+204,Caucasian,25 to 45,F,More than 3,0
+205,Caucasian,25 to 45,M,0,0
+206,Caucasian,25 to 45,M,0,0
+207,Caucasian,Less than 25,M,0,0
+208,African-American,Less than 25,F,0,1
+209,African-American,Less than 25,M,1 to 3,1
+210,Caucasian,Less than 25,M,1 to 3,1
+211,Caucasian,Greater than 45,F,0,0
+212,Caucasian,Greater than 45,M,0,0
+213,African-American,Less than 25,F,0,0
+214,African-American,25 to 45,F,0,0
+215,Caucasian,25 to 45,M,0,0
+216,African-American,25 to 45,F,More than 3,0
+217,African-American,Less than 25,F,1 to 3,0
+218,African-American,25 to 45,M,More than 3,0
+219,Caucasian,Greater than 45,M,0,1
+220,African-American,25 to 45,M,1 to 3,0
+221,African-American,25 to 45,F,More than 3,0
+222,African-American,Greater than 45,F,0,1
+223,Caucasian,25 to 45,F,1 to 3,1
+224,African-American,25 to 45,F,1 to 3,1
+225,African-American,25 to 45,F,More than 3,0
+226,African-American,Less than 25,F,1 to 3,1
+227,African-American,25 to 45,F,More than 3,0
+228,African-American,25 to 45,F,1 to 3,0
+229,African-American,25 to 45,F,More than 3,0
+230,African-American,25 to 45,F,0,1
+231,Caucasian,Greater than 45,F,0,0
+232,African-American,25 to 45,F,More than 3,1
+233,African-American,25 to 45,F,More than 3,1
+234,Caucasian,Greater than 45,F,1 to 3,0
+235,Caucasian,25 to 45,F,More than 3,1
+236,African-American,25 to 45,F,1 to 3,0
+237,African-American,Less than 25,F,More than 3,1
+238,Caucasian,Less than 25,F,0,1
+239,African-American,25 to 45,M,0,0
+240,Caucasian,25 to 45,M,0,1
+241,Caucasian,25 to 45,M,0,1
+242,African-American,Less than 25,M,0,1
+243,African-American,Greater than 45,F,More than 3,0
+244,African-American,25 to 45,M,0,0
+245,African-American,25 to 45,F,More than 3,0
+246,African-American,Less than 25,F,0,0
+247,African-American,25 to 45,M,0,0
+248,Caucasian,25 to 45,F,More than 3,1
+249,Caucasian,Less than 25,M,1 to 3,1
+250,Caucasian,25 to 45,F,1 to 3,1
+251,African-American,Less than 25,F,1 to 3,1
+252,African-American,25 to 45,F,1 to 3,0
+253,African-American,25 to 45,M,1 to 3,0
+254,African-American,Greater than 45,F,1 to 3,0
+255,African-American,25 to 45,M,1 to 3,0
+256,Caucasian,Greater than 45,F,0,1
+257,African-American,25 to 45,F,More than 3,0
+258,Caucasian,25 to 45,F,0,0
+259,African-American,Less than 25,F,0,1
+260,Caucasian,25 to 45,M,More than 3,1
+261,Caucasian,25 to 45,M,More than 3,0
+262,African-American,25 to 45,F,More than 3,1
+263,Caucasian,25 to 45,M,0,1
+264,Caucasian,25 to 45,F,1 to 3,0
+265,African-American,Greater than 45,F,0,0
+266,Caucasian,25 to 45,M,1 to 3,1
+267,African-American,25 to 45,M,More than 3,1
+268,Caucasian,25 to 45,M,1 to 3,1
+269,African-American,25 to 45,M,0,0
+270,African-American,25 to 45,F,More than 3,1
+271,African-American,Less than 25,F,1 to 3,1
+272,African-American,25 to 45,F,1 to 3,0
+273,Caucasian,25 to 45,F,More than 3,0
+274,Caucasian,25 to 45,F,1 to 3,1
+275,African-American,Less than 25,F,0,0
+276,African-American,25 to 45,F,More than 3,1
+277,African-American,25 to 45,F,0,0
+278,African-American,25 to 45,F,More than 3,1
+279,Caucasian,25 to 45,F,0,0
+280,Caucasian,25 to 45,F,More than 3,0
+281,Caucasian,25 to 45,F,1 to 3,0
+282,African-American,25 to 45,F,More than 3,1
+283,African-American,25 to 45,F,1 to 3,1
+284,Caucasian,25 to 45,F,More than 3,1
+285,African-American,25 to 45,F,More than 3,1
+286,African-American,Less than 25,F,1 to 3,0
+287,African-American,Less than 25,F,1 to 3,0
+288,Caucasian,Greater than 45,M,1 to 3,1
+289,African-American,Greater than 45,M,More than 3,0
+290,African-American,25 to 45,F,0,0
+291,African-American,25 to 45,F,1 to 3,0
+292,African-American,25 to 45,F,1 to 3,0
+293,African-American,Less than 25,F,0,0
+294,Caucasian,Less than 25,M,1 to 3,0
+295,Caucasian,25 to 45,M,0,0
+296,Caucasian,25 to 45,F,More than 3,1
+297,Caucasian,Less than 25,M,0,0
+298,African-American,Less than 25,M,0,0
+299,Caucasian,Less than 25,F,0,1
+300,Caucasian,25 to 45,F,1 to 3,0
+301,African-American,25 to 45,F,1 to 3,1
+302,African-American,25 to 45,M,1 to 3,0
+303,Caucasian,Greater than 45,F,0,0
+304,Caucasian,Less than 25,F,0,1
+305,Caucasian,25 to 45,F,1 to 3,1
+306,African-American,Less than 25,F,1 to 3,0
+307,African-American,25 to 45,F,More than 3,1
+308,African-American,Less than 25,M,1 to 3,0
+309,African-American,Less than 25,F,0,1
+310,African-American,25 to 45,M,More than 3,1
+311,Caucasian,25 to 45,M,1 to 3,1
+312,African-American,25 to 45,F,0,0
+313,African-American,25 to 45,F,1 to 3,0
+314,African-American,Less than 25,F,1 to 3,1
+315,African-American,Greater than 45,M,More than 3,1
+316,Caucasian,25 to 45,F,0,0
+317,African-American,25 to 45,F,More than 3,0
+318,African-American,25 to 45,F,More than 3,1
+319,African-American,25 to 45,F,1 to 3,1
+320,African-American,Less than 25,F,1 to 3,1
+321,Caucasian,25 to 45,F,More than 3,1
+322,African-American,25 to 45,M,1 to 3,1
+323,African-American,25 to 45,F,1 to 3,1
+324,Caucasian,Greater than 45,F,0,0
+325,African-American,Less than 25,F,1 to 3,1
+326,Caucasian,25 to 45,M,1 to 3,0
+327,Caucasian,Greater than 45,F,More than 3,0
+328,African-American,Less than 25,F,1 to 3,0
+329,Caucasian,25 to 45,F,0,1
+330,African-American,25 to 45,F,More than 3,1
+331,Caucasian,Less than 25,F,0,0
+332,African-American,25 to 45,F,More than 3,0
+333,African-American,25 to 45,M,More than 3,1
+334,African-American,25 to 45,M,1 to 3,1
+335,Caucasian,25 to 45,M,1 to 3,0
+336,African-American,25 to 45,M,1 to 3,1
+337,Caucasian,25 to 45,M,More than 3,0
+338,African-American,25 to 45,M,0,0
+339,African-American,25 to 45,M,More than 3,1
+340,Caucasian,Greater than 45,F,More than 3,0
+341,African-American,Less than 25,M,0,1
+342,African-American,25 to 45,F,0,0
+343,Caucasian,25 to 45,M,More than 3,1
+344,Caucasian,25 to 45,F,1 to 3,0
+345,Caucasian,25 to 45,M,0,0
+346,Caucasian,25 to 45,M,1 to 3,1
+347,African-American,25 to 45,M,1 to 3,0
+348,African-American,25 to 45,F,1 to 3,0
+349,Caucasian,Greater than 45,F,1 to 3,1
+350,African-American,25 to 45,F,1 to 3,0
+351,Caucasian,25 to 45,F,0,0
+352,African-American,25 to 45,M,1 to 3,0
+353,Caucasian,Greater than 45,F,More than 3,1
+354,African-American,Less than 25,F,1 to 3,1
+355,Caucasian,Greater than 45,M,1 to 3,1
+356,Caucasian,25 to 45,F,More than 3,0
+357,African-American,25 to 45,F,More than 3,1
+358,African-American,25 to 45,F,More than 3,1
+359,African-American,25 to 45,M,1 to 3,1
+360,African-American,Less than 25,F,0,1
+361,African-American,25 to 45,F,More than 3,1
+362,African-American,Less than 25,M,1 to 3,1
+363,African-American,Less than 25,F,1 to 3,1
+364,Caucasian,25 to 45,F,1 to 3,0
+365,Caucasian,Greater than 45,F,More than 3,1
+366,African-American,25 to 45,F,1 to 3,1
+367,Caucasian,Less than 25,F,1 to 3,1
+368,African-American,Less than 25,F,0,1
+369,Caucasian,Greater than 45,M,0,0
+370,African-American,Greater than 45,F,More than 3,1
+371,African-American,25 to 45,F,1 to 3,1
+372,African-American,25 to 45,M,0,0
+373,African-American,25 to 45,F,More than 3,1
+374,African-American,25 to 45,M,More than 3,1
+375,Caucasian,25 to 45,F,1 to 3,0
+376,African-American,25 to 45,M,More than 3,1
+377,Caucasian,25 to 45,F,1 to 3,0
+378,African-American,25 to 45,M,1 to 3,0
+379,African-American,25 to 45,F,0,1
+380,African-American,25 to 45,F,1 to 3,0
+381,African-American,Greater than 45,F,More than 3,0
+382,Caucasian,25 to 45,F,More than 3,1
+383,African-American,25 to 45,F,More than 3,1
+384,Caucasian,25 to 45,F,1 to 3,0
+385,African-American,Greater than 45,M,0,1
+386,African-American,25 to 45,F,More than 3,1
+387,African-American,Less than 25,M,1 to 3,1
+388,Caucasian,25 to 45,M,1 to 3,1
+389,African-American,25 to 45,M,1 to 3,1
+390,African-American,25 to 45,F,More than 3,1
+391,African-American,Greater than 45,F,0,1
+392,African-American,Less than 25,F,1 to 3,1
+393,Caucasian,25 to 45,F,More than 3,0
+394,African-American,Greater than 45,F,More than 3,0
+395,Caucasian,Greater than 45,F,More than 3,1
+396,African-American,25 to 45,F,More than 3,1
+397,African-American,Less than 25,M,0,0
+398,Caucasian,Greater than 45,M,0,0
+399,Caucasian,25 to 45,F,1 to 3,1
+400,Caucasian,25 to 45,F,More than 3,1
+401,African-American,25 to 45,F,More than 3,1
+402,African-American,25 to 45,F,More than 3,0
+403,Caucasian,Greater than 45,F,1 to 3,0
+404,Caucasian,Less than 25,M,0,0
+405,African-American,Greater than 45,F,More than 3,1
+406,Caucasian,Less than 25,F,0,0
+407,African-American,Less than 25,F,1 to 3,1
+408,African-American,25 to 45,F,More than 3,1
+409,African-American,Less than 25,F,1 to 3,0
+410,African-American,25 to 45,M,0,0
+411,Caucasian,25 to 45,F,More than 3,1
+412,African-American,25 to 45,F,1 to 3,1
+413,Caucasian,25 to 45,F,1 to 3,1
+414,African-American,Less than 25,F,1 to 3,1
+415,African-American,25 to 45,F,More than 3,1
+416,Caucasian,Less than 25,F,1 to 3,0
+417,African-American,25 to 45,M,1 to 3,0
+418,Caucasian,25 to 45,M,More than 3,1
+419,Caucasian,Greater than 45,M,0,0
+420,African-American,25 to 45,F,1 to 3,0
+421,Caucasian,25 to 45,F,More than 3,0
+422,African-American,Less than 25,F,1 to 3,0
+423,African-American,Less than 25,F,1 to 3,1
+424,African-American,Less than 25,F,1 to 3,1
+425,African-American,25 to 45,F,More than 3,1
+426,African-American,Greater than 45,M,1 to 3,0
+427,African-American,Less than 25,M,1 to 3,0
+428,Caucasian,25 to 45,F,More than 3,1
+429,African-American,Less than 25,F,1 to 3,0
+430,African-American,25 to 45,F,0,0
+431,African-American,25 to 45,M,1 to 3,1
+432,Caucasian,Greater than 45,M,0,0
+433,African-American,Less than 25,F,0,0
+434,African-American,25 to 45,F,1 to 3,1
+435,African-American,25 to 45,F,More than 3,1
+436,African-American,25 to 45,M,0,0
+437,Caucasian,25 to 45,F,0,0
+438,African-American,25 to 45,M,More than 3,1
+439,Caucasian,25 to 45,F,1 to 3,1
+440,African-American,Less than 25,F,1 to 3,1
+441,Caucasian,25 to 45,F,More than 3,1
+442,African-American,25 to 45,F,More than 3,0
+443,Caucasian,Greater than 45,F,1 to 3,0
+444,African-American,25 to 45,F,1 to 3,1
+445,African-American,25 to 45,F,More than 3,0
+446,Caucasian,Greater than 45,M,More than 3,1
+447,Caucasian,Greater than 45,F,1 to 3,1
+448,Caucasian,25 to 45,F,1 to 3,1
+449,Caucasian,Greater than 45,F,More than 3,1
+450,Caucasian,Less than 25,F,1 to 3,0
+451,African-American,25 to 45,M,1 to 3,0
+452,Caucasian,Greater than 45,M,More than 3,0
+453,African-American,25 to 45,M,More than 3,0
+454,African-American,Less than 25,F,0,1
+455,Caucasian,25 to 45,F,0,1
+456,African-American,25 to 45,F,More than 3,1
+457,African-American,25 to 45,M,0,0
+458,African-American,25 to 45,F,More than 3,1
+459,African-American,Less than 25,F,1 to 3,1
+460,African-American,25 to 45,F,1 to 3,0
+461,African-American,Greater than 45,F,More than 3,0
+462,African-American,Greater than 45,M,More than 3,0
+463,African-American,25 to 45,M,0,0
+464,African-American,25 to 45,M,1 to 3,1
+465,African-American,Less than 25,F,0,1
+466,African-American,Greater than 45,M,1 to 3,0
+467,African-American,25 to 45,F,More than 3,1
+468,African-American,25 to 45,F,More than 3,1
+469,African-American,Greater than 45,F,0,0
+470,Caucasian,25 to 45,M,0,0
+471,African-American,25 to 45,F,1 to 3,0
+472,African-American,25 to 45,F,More than 3,1
+473,Caucasian,25 to 45,M,0,0
+474,African-American,25 to 45,F,More than 3,1
+475,African-American,Greater than 45,F,0,0
+476,Caucasian,Less than 25,F,1 to 3,1
+477,African-American,25 to 45,F,0,0
+478,African-American,25 to 45,F,0,0
+479,African-American,25 to 45,F,0,1
+480,Caucasian,25 to 45,M,1 to 3,1
+481,African-American,25 to 45,F,1 to 3,1
+482,Caucasian,25 to 45,M,0,0
+483,African-American,Greater than 45,F,0,0
+484,Caucasian,25 to 45,F,More than 3,1
+485,Caucasian,25 to 45,M,More than 3,0
+486,Caucasian,25 to 45,F,1 to 3,1
+487,Caucasian,25 to 45,F,0,1
+488,African-American,Greater than 45,M,More than 3,0
+489,Caucasian,25 to 45,F,0,1
+490,African-American,Greater than 45,F,1 to 3,0
+491,African-American,25 to 45,M,More than 3,1
+492,Caucasian,Greater than 45,F,More than 3,0
+493,Caucasian,Less than 25,M,More than 3,0
+494,African-American,Less than 25,M,1 to 3,1
+495,Caucasian,25 to 45,F,1 to 3,1
+496,Caucasian,Greater than 45,M,1 to 3,0
+497,Caucasian,25 to 45,F,1 to 3,0
+498,African-American,25 to 45,M,0,1
+499,African-American,25 to 45,M,More than 3,0
+500,African-American,Greater than 45,M,1 to 3,0
+501,Caucasian,Greater than 45,M,1 to 3,0
+502,Caucasian,Greater than 45,F,1 to 3,1
+503,Caucasian,Greater than 45,M,More than 3,0
+504,African-American,25 to 45,F,0,0
+505,Caucasian,Greater than 45,F,1 to 3,0
+506,Caucasian,Less than 25,F,1 to 3,1
+507,Caucasian,25 to 45,F,More than 3,1
+508,African-American,25 to 45,M,0,0
+509,Caucasian,25 to 45,M,0,1
+510,Caucasian,25 to 45,M,1 to 3,1
+511,Caucasian,25 to 45,M,0,0
+512,Caucasian,Less than 25,F,1 to 3,1
+513,Caucasian,25 to 45,F,0,0
+514,African-American,25 to 45,F,More than 3,1
+515,African-American,25 to 45,F,1 to 3,0
+516,Caucasian,25 to 45,F,More than 3,1
+517,Caucasian,Greater than 45,F,1 to 3,1
+518,Caucasian,Greater than 45,F,1 to 3,0
+519,African-American,Less than 25,M,0,0
+520,African-American,25 to 45,M,1 to 3,0
+521,Caucasian,25 to 45,F,1 to 3,1
+522,Caucasian,25 to 45,M,More than 3,1
+523,African-American,Less than 25,F,0,1
+524,African-American,25 to 45,F,More than 3,0
+525,African-American,25 to 45,F,More than 3,1
+526,African-American,25 to 45,F,More than 3,0
+527,African-American,25 to 45,F,More than 3,1
+528,Caucasian,Less than 25,M,0,1
+529,African-American,25 to 45,F,More than 3,1
+530,African-American,Greater than 45,M,More than 3,0
+531,African-American,25 to 45,F,0,0
+532,Caucasian,Less than 25,F,1 to 3,1
+533,Caucasian,25 to 45,F,More than 3,0
+534,Caucasian,Greater than 45,M,0,0
+535,Caucasian,25 to 45,F,0,0
+536,African-American,Greater than 45,F,1 to 3,0
+537,African-American,Greater than 45,M,More than 3,0
+538,African-American,Less than 25,F,0,1
+539,Caucasian,25 to 45,F,1 to 3,1
+540,Caucasian,25 to 45,F,0,0
+541,Caucasian,Less than 25,F,More than 3,1
+542,Caucasian,25 to 45,F,More than 3,0
+543,Caucasian,Greater than 45,F,1 to 3,1
+544,African-American,Less than 25,M,1 to 3,0
+545,African-American,25 to 45,M,1 to 3,0
+546,African-American,Less than 25,F,0,0
+547,Caucasian,25 to 45,F,1 to 3,1
+548,Caucasian,Less than 25,F,More than 3,1
+549,African-American,Less than 25,F,0,1
+550,African-American,25 to 45,F,More than 3,1
+551,African-American,25 to 45,F,More than 3,0
+552,African-American,25 to 45,M,1 to 3,0
+553,African-American,Greater than 45,M,0,0
+554,African-American,25 to 45,F,More than 3,1
+555,Caucasian,Greater than 45,F,More than 3,1
+556,Caucasian,25 to 45,F,More than 3,1
+557,Caucasian,25 to 45,M,0,1
+558,African-American,25 to 45,F,More than 3,1
+559,African-American,25 to 45,F,More than 3,1
+560,Caucasian,Greater than 45,M,0,0
+561,African-American,25 to 45,F,1 to 3,0
+562,African-American,25 to 45,M,1 to 3,0
+563,African-American,Less than 25,F,1 to 3,0
+564,Caucasian,25 to 45,M,0,0
+565,African-American,25 to 45,F,0,0
+566,Caucasian,25 to 45,F,0,1
+567,Caucasian,Less than 25,M,0,1
+568,African-American,Greater than 45,F,More than 3,1
+569,African-American,25 to 45,F,1 to 3,1
+570,African-American,Less than 25,F,1 to 3,0
+571,Caucasian,Greater than 45,M,1 to 3,1
+572,Caucasian,25 to 45,F,1 to 3,1
+573,Caucasian,Greater than 45,F,More than 3,0
+574,African-American,25 to 45,F,More than 3,1
+575,African-American,25 to 45,F,1 to 3,0
+576,African-American,25 to 45,F,0,0
+577,Caucasian,Greater than 45,F,1 to 3,0
+578,Caucasian,Greater than 45,F,0,1
+579,Caucasian,25 to 45,F,More than 3,1
+580,Caucasian,Greater than 45,F,1 to 3,1
+581,African-American,25 to 45,M,1 to 3,1
+582,African-American,25 to 45,M,0,0
+583,Caucasian,25 to 45,F,More than 3,1
+584,African-American,25 to 45,F,1 to 3,1
+585,African-American,25 to 45,F,More than 3,1
+586,African-American,25 to 45,F,1 to 3,0
+587,African-American,25 to 45,M,More than 3,1
+588,African-American,25 to 45,F,1 to 3,1
+589,African-American,Less than 25,F,1 to 3,1
+590,African-American,25 to 45,F,1 to 3,1
+591,African-American,Greater than 45,M,More than 3,1
+592,Caucasian,25 to 45,F,0,1
+593,Caucasian,25 to 45,F,1 to 3,0
+594,African-American,25 to 45,M,1 to 3,1
+595,African-American,25 to 45,M,More than 3,0
+596,African-American,Greater than 45,F,1 to 3,1
+597,Caucasian,25 to 45,M,0,1
+598,African-American,25 to 45,F,More than 3,0
+599,Caucasian,25 to 45,F,0,1
+600,Caucasian,Greater than 45,M,More than 3,1
+601,African-American,Less than 25,M,0,0
+602,African-American,25 to 45,F,More than 3,1
+603,African-American,Greater than 45,M,1 to 3,0
+604,African-American,Less than 25,F,More than 3,1
+605,African-American,Greater than 45,F,0,0
+606,African-American,Greater than 45,F,1 to 3,0
+607,African-American,25 to 45,F,1 to 3,1
+608,African-American,25 to 45,F,0,1
+609,African-American,Less than 25,F,More than 3,1
+610,Caucasian,25 to 45,M,1 to 3,1
+611,African-American,Greater than 45,F,1 to 3,1
+612,African-American,Less than 25,F,1 to 3,0
+613,African-American,25 to 45,F,More than 3,1
+614,African-American,Less than 25,F,0,1
+615,Caucasian,Greater than 45,M,More than 3,0
+616,Caucasian,Greater than 45,F,1 to 3,0
+617,African-American,Less than 25,F,More than 3,1
+618,African-American,25 to 45,M,More than 3,1
+619,African-American,25 to 45,M,More than 3,1
+620,Caucasian,Greater than 45,F,0,0
+621,Caucasian,25 to 45,M,1 to 3,0
+622,Caucasian,Less than 25,M,1 to 3,1
+623,African-American,25 to 45,F,1 to 3,1
+624,Caucasian,25 to 45,F,1 to 3,1
+625,African-American,25 to 45,F,More than 3,1
+626,African-American,Greater than 45,F,More than 3,0
+627,African-American,25 to 45,M,More than 3,1
+628,African-American,25 to 45,F,0,0
+629,Caucasian,25 to 45,M,1 to 3,1
+630,African-American,25 to 45,M,0,0
+631,Caucasian,25 to 45,F,0,0
+632,African-American,25 to 45,F,More than 3,1
+633,African-American,25 to 45,F,More than 3,1
+634,African-American,25 to 45,M,More than 3,0
+635,Caucasian,25 to 45,M,1 to 3,1
+636,African-American,Less than 25,F,0,1
+637,Caucasian,25 to 45,F,1 to 3,0
+638,African-American,25 to 45,M,More than 3,1
+639,Caucasian,Less than 25,F,1 to 3,1
+640,African-American,25 to 45,M,1 to 3,0
+641,Caucasian,25 to 45,F,0,0
+642,African-American,Greater than 45,F,More than 3,0
+643,African-American,25 to 45,F,More than 3,1
+644,African-American,Greater than 45,F,More than 3,0
+645,Caucasian,25 to 45,F,1 to 3,1
+646,Caucasian,25 to 45,F,1 to 3,1
+647,African-American,Greater than 45,F,1 to 3,0
+648,Caucasian,Greater than 45,M,1 to 3,1
+649,African-American,25 to 45,F,1 to 3,0
+650,African-American,Greater than 45,F,More than 3,1
+651,Caucasian,25 to 45,M,More than 3,1
+652,African-American,Less than 25,M,0,1
+653,Caucasian,25 to 45,F,1 to 3,1
+654,African-American,25 to 45,F,1 to 3,1
+655,African-American,25 to 45,M,0,0
+656,Caucasian,25 to 45,F,More than 3,1
+657,African-American,25 to 45,F,1 to 3,1
+658,African-American,Less than 25,F,0,0
+659,Caucasian,Less than 25,M,0,0
+660,African-American,25 to 45,F,More than 3,1
+661,African-American,25 to 45,F,0,1
+662,African-American,25 to 45,F,1 to 3,0
+663,Caucasian,Greater than 45,M,1 to 3,0
+664,Caucasian,Greater than 45,F,1 to 3,1
+665,Caucasian,Less than 25,F,1 to 3,0
+666,African-American,25 to 45,F,1 to 3,0
+667,Caucasian,25 to 45,F,0,1
+668,African-American,25 to 45,F,1 to 3,0
+669,Caucasian,25 to 45,M,1 to 3,1
+670,Caucasian,Greater than 45,M,0,0
+671,African-American,Less than 25,F,1 to 3,1
+672,African-American,Less than 25,M,0,1
+673,Caucasian,Greater than 45,F,1 to 3,0
+674,Caucasian,25 to 45,M,1 to 3,0
+675,Caucasian,Greater than 45,F,More than 3,0
+676,African-American,25 to 45,M,0,0
+677,African-American,25 to 45,F,More than 3,1
+678,Caucasian,25 to 45,F,More than 3,1
+679,African-American,Less than 25,M,1 to 3,0
+680,Caucasian,25 to 45,M,1 to 3,1
+681,African-American,25 to 45,F,0,1
+682,African-American,Less than 25,F,0,0
+683,Caucasian,25 to 45,M,0,0
+684,Caucasian,25 to 45,F,1 to 3,0
+685,African-American,Greater than 45,M,0,0
+686,Caucasian,25 to 45,F,0,0
+687,Caucasian,25 to 45,F,1 to 3,0
+688,African-American,25 to 45,M,1 to 3,0
+689,African-American,25 to 45,M,1 to 3,1
+690,African-American,Greater than 45,M,1 to 3,0
+691,African-American,25 to 45,M,0,0
+692,African-American,25 to 45,F,More than 3,0
+693,African-American,25 to 45,F,More than 3,1
+694,Caucasian,25 to 45,M,0,0
+695,Caucasian,Less than 25,F,0,0
+696,African-American,Greater than 45,M,More than 3,0
+697,Caucasian,25 to 45,F,1 to 3,0
+698,African-American,Greater than 45,F,More than 3,1
+699,African-American,Greater than 45,F,More than 3,1
+700,African-American,25 to 45,M,1 to 3,1
+701,African-American,25 to 45,M,0,0
+702,African-American,Greater than 45,F,1 to 3,0
+703,African-American,Less than 25,F,1 to 3,1
+704,Caucasian,Greater than 45,F,1 to 3,0
+705,African-American,Less than 25,F,More than 3,1
+706,Caucasian,25 to 45,F,0,0
+707,Caucasian,Greater than 45,F,0,1
+708,Caucasian,Greater than 45,M,1 to 3,0
+709,African-American,25 to 45,F,0,1
+710,African-American,25 to 45,F,0,0
+711,African-American,25 to 45,M,More than 3,1
+712,African-American,Less than 25,F,1 to 3,1
+713,Caucasian,25 to 45,M,1 to 3,1
+714,Caucasian,25 to 45,M,1 to 3,1
+715,Caucasian,25 to 45,F,0,1
+716,African-American,25 to 45,F,1 to 3,1
+717,African-American,25 to 45,F,More than 3,1
+718,African-American,25 to 45,M,0,0
+719,Caucasian,Less than 25,F,0,0
+720,African-American,25 to 45,F,More than 3,1
+721,Caucasian,25 to 45,F,More than 3,1
+722,African-American,Less than 25,F,More than 3,0
+723,African-American,Greater than 45,F,More than 3,1
+724,African-American,25 to 45,M,0,0
+725,African-American,25 to 45,F,More than 3,1
+726,Caucasian,25 to 45,M,0,0
+727,Caucasian,25 to 45,M,1 to 3,0
+728,African-American,Less than 25,F,1 to 3,0
+729,Caucasian,25 to 45,M,1 to 3,0
+730,African-American,Less than 25,F,1 to 3,1
+731,Caucasian,25 to 45,M,1 to 3,0
+732,African-American,25 to 45,F,More than 3,1
+733,African-American,25 to 45,F,More than 3,1
+734,African-American,Greater than 45,F,0,1
+735,Caucasian,25 to 45,F,1 to 3,0
+736,African-American,Less than 25,M,1 to 3,1
+737,Caucasian,25 to 45,M,1 to 3,0
+738,Caucasian,Less than 25,F,1 to 3,1
+739,Caucasian,25 to 45,F,More than 3,0
+740,African-American,25 to 45,F,More than 3,1
+741,Caucasian,Less than 25,M,0,0
+742,African-American,Less than 25,M,1 to 3,0
+743,Caucasian,25 to 45,F,1 to 3,1
+744,Caucasian,25 to 45,M,1 to 3,1
+745,African-American,Less than 25,F,More than 3,1
+746,African-American,25 to 45,F,More than 3,1
+747,African-American,25 to 45,F,More than 3,0
+748,Caucasian,25 to 45,F,1 to 3,0
+749,African-American,Less than 25,F,1 to 3,1
+750,African-American,25 to 45,M,More than 3,1
+751,Caucasian,Greater than 45,M,1 to 3,0
+752,African-American,25 to 45,F,1 to 3,1
+753,African-American,25 to 45,F,More than 3,1
+754,Caucasian,25 to 45,F,1 to 3,0
+755,African-American,25 to 45,M,1 to 3,0
+756,Caucasian,25 to 45,F,More than 3,0
+757,Caucasian,25 to 45,F,1 to 3,0
+758,African-American,25 to 45,F,1 to 3,1
+759,Caucasian,Less than 25,F,More than 3,1
+760,Caucasian,Greater than 45,M,1 to 3,0
+761,African-American,Less than 25,M,1 to 3,1
+762,African-American,25 to 45,F,More than 3,1
+763,Caucasian,Greater than 45,F,1 to 3,1
+764,Caucasian,25 to 45,M,0,0
+765,Caucasian,25 to 45,F,0,0
+766,Caucasian,Greater than 45,M,0,0
+767,Caucasian,25 to 45,F,1 to 3,1
+768,Caucasian,25 to 45,M,0,0
+769,African-American,Less than 25,F,1 to 3,1
+770,Caucasian,25 to 45,F,0,0
+771,African-American,25 to 45,M,More than 3,1
+772,Caucasian,25 to 45,F,1 to 3,0
+773,Caucasian,25 to 45,F,More than 3,1
+774,African-American,25 to 45,F,1 to 3,0
+775,Caucasian,Less than 25,F,0,1
+776,Caucasian,25 to 45,F,More than 3,1
+777,Caucasian,Greater than 45,F,1 to 3,1
+778,Caucasian,Less than 25,F,1 to 3,1
+779,Caucasian,Greater than 45,M,More than 3,1
+780,African-American,Less than 25,F,1 to 3,0
+781,African-American,25 to 45,M,0,0
+782,Caucasian,Greater than 45,F,More than 3,0
+783,Caucasian,25 to 45,F,More than 3,1
+784,African-American,Less than 25,F,1 to 3,0
+785,African-American,Less than 25,F,0,1
+786,African-American,25 to 45,F,1 to 3,1
+787,Caucasian,Greater than 45,M,0,0
+788,Caucasian,25 to 45,F,1 to 3,1
+789,African-American,Less than 25,F,0,0
+790,Caucasian,Greater than 45,F,0,0
+791,African-American,Less than 25,F,0,1
+792,African-American,Greater than 45,F,More than 3,0
+793,African-American,Greater than 45,F,1 to 3,0
+794,African-American,Less than 25,F,1 to 3,1
+795,African-American,25 to 45,M,More than 3,1
+796,African-American,25 to 45,M,1 to 3,0
+797,Caucasian,Greater than 45,F,1 to 3,0
+798,Caucasian,Less than 25,F,1 to 3,0
+799,African-American,25 to 45,F,1 to 3,1
+800,African-American,Less than 25,M,1 to 3,1
+801,Caucasian,Greater than 45,F,More than 3,0
+802,African-American,Less than 25,F,1 to 3,0
+803,African-American,Less than 25,F,0,0
+804,Caucasian,Greater than 45,M,0,0
+805,African-American,Less than 25,F,0,0
+806,Caucasian,25 to 45,M,0,0
+807,African-American,25 to 45,F,More than 3,1
+808,African-American,Less than 25,F,0,1
+809,Caucasian,25 to 45,M,1 to 3,0
+810,African-American,Greater than 45,F,0,0
+811,Caucasian,Greater than 45,F,0,0
+812,Caucasian,Greater than 45,F,0,1
+813,African-American,Less than 25,F,1 to 3,1
+814,African-American,Less than 25,F,0,0
+815,Caucasian,25 to 45,F,1 to 3,1
+816,African-American,25 to 45,F,1 to 3,0
+817,Caucasian,25 to 45,F,0,0
+818,Caucasian,25 to 45,F,1 to 3,1
+819,Caucasian,25 to 45,F,More than 3,1
+820,Caucasian,Greater than 45,F,0,1
+821,African-American,25 to 45,F,1 to 3,0
+822,Caucasian,Greater than 45,M,0,0
+823,African-American,25 to 45,F,1 to 3,1
+824,African-American,Greater than 45,M,1 to 3,0
+825,African-American,25 to 45,M,0,1
+826,African-American,Less than 25,F,More than 3,1
+827,Caucasian,25 to 45,F,0,1
+828,Caucasian,Less than 25,F,1 to 3,1
+829,African-American,25 to 45,F,1 to 3,0
+830,Caucasian,25 to 45,F,More than 3,1
+831,African-American,Greater than 45,F,More than 3,1
+832,African-American,25 to 45,F,More than 3,1
+833,Caucasian,Less than 25,M,0,1
+834,Caucasian,25 to 45,M,0,0
+835,African-American,25 to 45,F,More than 3,1
+836,African-American,25 to 45,F,0,1
+837,African-American,Greater than 45,M,More than 3,0
+838,African-American,25 to 45,F,More than 3,1
+839,Caucasian,Greater than 45,M,More than 3,1
+840,Caucasian,Less than 25,F,1 to 3,0
+841,Caucasian,Greater than 45,M,1 to 3,0
+842,Caucasian,Greater than 45,M,1 to 3,0
+843,African-American,Greater than 45,M,More than 3,1
+844,African-American,Less than 25,F,0,1
+845,African-American,Less than 25,F,More than 3,1
+846,African-American,25 to 45,F,1 to 3,0
+847,Caucasian,Greater than 45,F,0,1
+848,African-American,25 to 45,M,1 to 3,0
+849,African-American,25 to 45,F,More than 3,1
+850,Caucasian,25 to 45,F,More than 3,1
+851,African-American,Greater than 45,F,More than 3,0
+852,African-American,25 to 45,M,0,1
+853,African-American,Less than 25,F,0,1
+854,African-American,25 to 45,F,More than 3,0
+855,Caucasian,25 to 45,F,More than 3,1
+856,African-American,Greater than 45,M,1 to 3,0
+857,Caucasian,Less than 25,F,0,0
+858,African-American,25 to 45,M,0,1
+859,Caucasian,Greater than 45,M,0,0
+860,Caucasian,25 to 45,M,0,0
+861,African-American,25 to 45,F,More than 3,1
+862,African-American,Greater than 45,F,1 to 3,1
+863,Caucasian,Greater than 45,F,1 to 3,0
+864,Caucasian,Less than 25,F,1 to 3,1
+865,African-American,25 to 45,F,More than 3,1
+866,African-American,25 to 45,M,0,1
+867,African-American,25 to 45,F,More than 3,1
+868,African-American,25 to 45,M,More than 3,0
+869,African-American,25 to 45,F,More than 3,1
+870,Caucasian,Greater than 45,F,More than 3,0
+871,Caucasian,Less than 25,F,1 to 3,0
+872,Caucasian,25 to 45,F,More than 3,0
+873,African-American,25 to 45,F,1 to 3,1
+874,Caucasian,Less than 25,F,0,1
+875,African-American,Less than 25,F,0,1
+876,Caucasian,25 to 45,M,1 to 3,0
+877,African-American,Less than 25,F,0,0
+878,African-American,Less than 25,F,0,1
+879,Caucasian,Greater than 45,F,1 to 3,0
+880,African-American,25 to 45,F,More than 3,1
+881,African-American,25 to 45,F,More than 3,1
+882,African-American,Greater than 45,M,1 to 3,0
+883,African-American,25 to 45,F,More than 3,0
+884,African-American,25 to 45,F,1 to 3,1
+885,African-American,25 to 45,F,1 to 3,1
+886,Caucasian,25 to 45,F,1 to 3,0
+887,African-American,25 to 45,F,More than 3,1
+888,African-American,25 to 45,F,1 to 3,0
+889,Caucasian,Less than 25,F,0,0
+890,Caucasian,Greater than 45,F,0,0
+891,Caucasian,25 to 45,F,0,0
+892,Caucasian,25 to 45,F,1 to 3,1
+893,Caucasian,25 to 45,M,0,0
+894,African-American,25 to 45,M,1 to 3,0
+895,Caucasian,25 to 45,M,0,1
+896,African-American,Less than 25,M,1 to 3,1
+897,Caucasian,25 to 45,M,0,0
+898,African-American,Greater than 45,F,More than 3,0
+899,Caucasian,Greater than 45,M,1 to 3,0
+900,African-American,25 to 45,F,0,0
+901,Caucasian,25 to 45,F,More than 3,1
+902,Caucasian,Greater than 45,M,0,0
+903,Caucasian,25 to 45,F,More than 3,1
+904,African-American,Less than 25,F,1 to 3,0
+905,African-American,25 to 45,F,More than 3,1
+906,African-American,Less than 25,F,0,0
+907,African-American,Less than 25,F,0,0
+908,Caucasian,25 to 45,F,1 to 3,0
+909,Caucasian,25 to 45,F,0,0
+910,Caucasian,Greater than 45,M,1 to 3,0
+911,African-American,25 to 45,M,0,1
+912,African-American,Less than 25,F,0,0
+913,Caucasian,25 to 45,F,1 to 3,1
+914,Caucasian,25 to 45,M,0,0
+915,African-American,25 to 45,F,More than 3,1
+916,African-American,25 to 45,F,More than 3,1
+917,Caucasian,25 to 45,F,0,0
+918,African-American,Less than 25,F,1 to 3,1
+919,Caucasian,25 to 45,F,0,1
+920,Caucasian,Less than 25,M,0,0
+921,African-American,Greater than 45,F,1 to 3,0
+922,African-American,Less than 25,F,0,1
+923,African-American,Less than 25,F,1 to 3,1
+924,Caucasian,Greater than 45,M,0,0
+925,African-American,Greater than 45,F,0,1
+926,African-American,25 to 45,M,0,0
+927,African-American,Less than 25,M,0,1
+928,Caucasian,25 to 45,F,1 to 3,0
+929,Caucasian,25 to 45,F,0,0
+930,African-American,25 to 45,F,More than 3,1
+931,Caucasian,25 to 45,M,0,0
+932,African-American,25 to 45,M,1 to 3,0
+933,African-American,25 to 45,M,More than 3,1
+934,African-American,25 to 45,F,0,0
+935,African-American,25 to 45,F,More than 3,0
+936,African-American,25 to 45,M,More than 3,1
+937,African-American,Less than 25,M,0,1
+938,Caucasian,25 to 45,M,0,0
+939,African-American,25 to 45,M,1 to 3,0
+940,Caucasian,25 to 45,F,1 to 3,0
+941,African-American,Greater than 45,F,More than 3,1
+942,African-American,25 to 45,F,1 to 3,0
+943,African-American,25 to 45,F,More than 3,1
+944,African-American,25 to 45,F,More than 3,0
+945,African-American,25 to 45,M,More than 3,1
+946,African-American,25 to 45,F,0,0
+947,Caucasian,25 to 45,F,More than 3,1
+948,African-American,Less than 25,F,0,1
+949,African-American,Less than 25,F,0,0
+950,Caucasian,Greater than 45,M,0,0
+951,Caucasian,25 to 45,M,0,1
+952,Caucasian,25 to 45,M,1 to 3,0
+953,African-American,25 to 45,M,More than 3,0
+954,African-American,Less than 25,M,1 to 3,1
+955,African-American,25 to 45,F,1 to 3,1
+956,Caucasian,25 to 45,F,1 to 3,0
+957,African-American,25 to 45,M,0,1
+958,African-American,25 to 45,M,More than 3,0
+959,African-American,25 to 45,F,0,0
+960,African-American,25 to 45,M,0,1
+961,Caucasian,Less than 25,F,1 to 3,0
+962,African-American,Less than 25,F,More than 3,1
+963,Caucasian,25 to 45,F,More than 3,1
+964,African-American,Less than 25,F,0,1
+965,Caucasian,Less than 25,F,0,1
+966,Caucasian,25 to 45,M,0,0
+967,Caucasian,Greater than 45,F,0,0
+968,African-American,Greater than 45,F,1 to 3,0
+969,Caucasian,25 to 45,F,0,0
+970,Caucasian,25 to 45,F,0,1
+971,African-American,Less than 25,M,0,1
+972,Caucasian,25 to 45,F,0,0
+973,African-American,25 to 45,M,0,1
+974,African-American,Less than 25,F,1 to 3,1
+975,African-American,Less than 25,F,1 to 3,1
+976,Caucasian,25 to 45,M,1 to 3,0
+977,African-American,25 to 45,F,1 to 3,0
+978,African-American,25 to 45,F,0,1
+979,Caucasian,25 to 45,M,0,0
+980,African-American,25 to 45,F,More than 3,1
+981,Caucasian,25 to 45,F,More than 3,1
+982,Caucasian,Greater than 45,F,0,1
+983,Caucasian,25 to 45,M,0,1
+984,African-American,Less than 25,F,0,0
+985,Caucasian,25 to 45,F,More than 3,1
+986,African-American,25 to 45,M,0,0
+987,African-American,25 to 45,F,More than 3,1
+988,African-American,Less than 25,F,0,0
+989,African-American,Less than 25,F,1 to 3,1
+990,African-American,Less than 25,F,1 to 3,1
+991,African-American,25 to 45,F,0,0
+992,Caucasian,25 to 45,F,1 to 3,0
+993,Caucasian,Less than 25,F,0,0
+994,Caucasian,Greater than 45,F,More than 3,0
+995,Caucasian,25 to 45,F,0,0
+996,African-American,25 to 45,F,0,0
+997,Caucasian,25 to 45,F,0,0
+998,Caucasian,Less than 25,M,1 to 3,1
+999,African-American,25 to 45,F,More than 3,1
+1000,Caucasian,25 to 45,F,0,1
+1001,Caucasian,25 to 45,F,More than 3,0
+1002,Caucasian,25 to 45,F,0,0
+1003,Caucasian,25 to 45,M,1 to 3,1
+1004,Caucasian,Less than 25,F,0,0
+1005,African-American,Greater than 45,M,More than 3,1
+1006,Caucasian,Less than 25,F,0,0
+1007,African-American,Greater than 45,F,More than 3,1
+1008,Caucasian,25 to 45,F,1 to 3,0
+1009,African-American,25 to 45,F,1 to 3,1
+1010,African-American,25 to 45,F,1 to 3,0
+1011,Caucasian,Less than 25,M,1 to 3,1
+1012,African-American,25 to 45,M,1 to 3,0
+1013,Caucasian,25 to 45,M,0,0
+1014,African-American,25 to 45,F,0,0
+1015,African-American,Greater than 45,F,1 to 3,1
+1016,Caucasian,Greater than 45,M,1 to 3,1
+1017,Caucasian,25 to 45,F,0,0
+1018,African-American,25 to 45,M,0,0
+1019,African-American,25 to 45,F,0,0
+1020,African-American,25 to 45,M,More than 3,0
+1021,African-American,25 to 45,F,More than 3,0
+1022,Caucasian,25 to 45,F,1 to 3,0
+1023,Caucasian,25 to 45,F,0,0
+1024,Caucasian,25 to 45,M,1 to 3,1
+1025,African-American,25 to 45,F,1 to 3,1
+1026,Caucasian,Greater than 45,M,0,1
+1027,Caucasian,Greater than 45,F,1 to 3,1
+1028,African-American,Less than 25,F,1 to 3,1
+1029,African-American,25 to 45,F,1 to 3,1
+1030,African-American,25 to 45,F,More than 3,1
+1031,African-American,Less than 25,M,0,1
+1032,Caucasian,Less than 25,F,More than 3,1
+1033,Caucasian,25 to 45,M,1 to 3,1
+1034,African-American,25 to 45,F,More than 3,1
+1035,Caucasian,Greater than 45,F,1 to 3,0
+1036,African-American,25 to 45,M,More than 3,1
+1037,Caucasian,Greater than 45,M,0,0
+1038,African-American,Less than 25,F,0,1
+1039,Caucasian,Less than 25,F,1 to 3,0
+1040,Caucasian,Greater than 45,M,0,0
+1041,African-American,25 to 45,F,More than 3,1
+1042,Caucasian,25 to 45,M,More than 3,0
+1043,African-American,25 to 45,F,0,1
+1044,African-American,25 to 45,M,More than 3,1
+1045,African-American,25 to 45,F,More than 3,1
+1046,African-American,Greater than 45,F,More than 3,0
+1047,African-American,Less than 25,F,0,1
+1048,African-American,25 to 45,F,More than 3,1
+1049,African-American,Greater than 45,M,More than 3,1
+1050,Caucasian,Less than 25,M,0,0
+1051,African-American,Less than 25,F,More than 3,1
+1052,Caucasian,Less than 25,F,1 to 3,0
+1053,Caucasian,25 to 45,M,1 to 3,1
+1054,Caucasian,Greater than 45,M,More than 3,0
+1055,African-American,Greater than 45,F,1 to 3,0

@@ -1,0 +1,20 @@
+# Reference software stack of the reported results: Python 3.12.13, CPU only (PAPERREPRO_DEVICE=cpu, one thread per fit).
+#   python3.12 -m venv .venv && source .venv/bin/activate
+#   pip install -r environment/requirements.txt
+# On Linux, the CPU build of torch avoids the CUDA dependencies:
+#   pip install -r environment/requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.0.6
+scikit-learn==1.9.1
+fairlearn==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+folktables==0.0.12
+nbformat==5.11.1
+ipython==9.17.1
+requests==2.34.2
+# only to compute the CelebA image embeddings (tools/prepare_celeba_original.py)
+torchvision==0.29.1
+pillow==13.0.0

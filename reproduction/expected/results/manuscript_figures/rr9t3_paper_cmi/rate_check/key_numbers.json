@@ -1,0 +1,47 @@
+{
+  "draws_per_m": 500,
+  "m_grid": [
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000,
+    16000
+  ],
+  "fit_min_m": 1000,
+  "delta": 0.05,
+  "policies": 364,
+  "binary_policies": 338,
+  "binary_ratio_fit_median": 1.0037337028783337,
+  "binary_ratio_fit_iqr": [
+    0.9663613418069796,
+    1.032811397980881
+  ],
+  "binary_exponent_range_of_group_medians": [
+    -0.8129357760664078,
+    -0.5540436840629644
+  ],
+  "binary_bound_at_n_range": [
+    1.1500639488232067,
+    63.69112072801205
+  ],
+  "binary_q95_at_n_range": [
+    5.253584998565759e-06,
+    0.0083115749406788
+  ],
+  "binary_bound_over_q95_min": 863.8886210990149,
+  "binary_precondition_share_at_n": 0.15384615384615385,
+  "bound_covers_all_draws_when_applicable": true,
+  "acs_ratio_at_n_by_task_policy": {
+    "ACS|deterministic": NaN,
+    "ACS|randomized": 0.9579933979814889,
+    "ACS-large|randomized": 0.9884761440062512
+  },
+  "acs_ratio_fit_by_task_policy": {
+    "ACS|deterministic": NaN,
+    "ACS|randomized": 1.0123131709737514,
+    "ACS-large|randomized": 0.805301117471117
+  },
+  "acs_precondition_share_at_n": 0.0
+}

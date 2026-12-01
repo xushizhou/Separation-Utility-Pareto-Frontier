@@ -1,0 +1,80 @@
+dataset,policy,method,soft_cmi,binned_cmi_corrected
+Adult,deterministic,Adversarial,0.323,0.169
+Adult,deterministic,CMI,0.255,0.101
+Adult,deterministic,ERM-Deep (X),0.181,0.028
+Adult,deterministic,ExpGrad,0.114,0.228
+Adult,deterministic,FERMI,0.551,0.398
+Adult,deterministic,FR-Train,0.19,0.036
+Adult,deterministic,FairDRO,0.236,0.083
+Adult,deterministic,FairDummy,0.253,0.1
+Adult,deterministic,FairProjection,0.281,0.127
+Adult,deterministic,InfoFair,0.162,0.008
+Adult,deterministic,ThresholdOptimizer,0.275,20.072
+Adult,randomized,Adversarial,0.276,17.429
+Adult,randomized,CMI,0.658,43.599
+Adult,randomized,ERM-Deep (X),0.023,0.434
+Adult,randomized,ExpGrad (soft mixture),0.019,0.598
+Adult,randomized,FERMI,0.394,38.968
+Adult,randomized,FR-Train,0.529,21.573
+Adult,randomized,FairDRO,0.676,35.668
+Adult,randomized,FairDummy,0.2,20.178
+Adult,randomized,FairProjection,0.81,76.435
+Adult,randomized,InfoFair,0.123,13.468
+Bank,deterministic,Adversarial,0.708,0.598
+Bank,deterministic,CMI,0.501,0.391
+Bank,deterministic,ERM-Deep (X),0.839,0.728
+Bank,deterministic,ERM-Deep ([Z|X]),1.173,1.062
+Bank,deterministic,ExpGrad,0.407,0.421
+Bank,deterministic,FERMI,0.739,0.628
+Bank,deterministic,FR-Train,0.692,0.582
+Bank,deterministic,FairDRO,0.705,0.594
+Bank,deterministic,FairDummy,0.378,0.267
+Bank,deterministic,FairProjection,0.325,0.215
+Bank,deterministic,InfoFair,0.674,0.564
+Bank,deterministic,ThresholdOptimizer,0.15,36.964
+Bank,randomized,Adversarial,0.016,0.002
+Bank,randomized,CMI,0.529,2.244
+Bank,randomized,ERM-Deep (X),0.847,3.406
+Bank,randomized,ERM-Deep ([Z|X]),0.881,3.538
+Bank,randomized,ExpGrad (soft mixture),0.769,4.593
+Bank,randomized,FERMI,0.384,1.591
+Bank,randomized,FR-Train,0.406,1.627
+Bank,randomized,FairDRO,0.776,3.584
+Bank,randomized,FairDummy,0.135,0.648
+Bank,randomized,FairProjection,0.2,1.474
+Bank,randomized,InfoFair,0.82,4.03
+COMPAS,deterministic,Adversarial,1.75,0.803
+COMPAS,deterministic,CMI,0.912,0.154
+COMPAS,deterministic,ExpGrad,1.869,18.172
+COMPAS,deterministic,FERMI,2.364,1.417
+COMPAS,deterministic,FR-Train,1.874,0.927
+COMPAS,deterministic,FairDRO,2.254,1.307
+COMPAS,deterministic,FairDummy,2.895,1.948
+COMPAS,deterministic,FairProjection,3.552,2.605
+COMPAS,deterministic,InfoFair,3.456,2.509
+COMPAS,deterministic,ThresholdOptimizer,0.567,675.03
+COMPAS,randomized,Adversarial,0.813,41.976
+COMPAS,randomized,CMI,0.834,108.796
+COMPAS,randomized,ExpGrad (soft mixture),0.019,9.343
+COMPAS,randomized,FERMI,0.833,106.288
+COMPAS,randomized,FR-Train,1.063,98.952
+COMPAS,randomized,FairDRO,1.14,103.526
+COMPAS,randomized,FairDummy,0.974,67.365
+COMPAS,randomized,FairProjection,1.05,134.437
+COMPAS,randomized,InfoFair,0.923,109.288
+CelebA,deterministic,Adversarial,0.296,0.286
+CelebA,deterministic,CMI,0.834,0.809
+CelebA,deterministic,FERMI,1.323,1.298
+CelebA,deterministic,FR-Train,1.21,1.186
+CelebA,deterministic,FairDRO,1.121,1.096
+CelebA,deterministic,FairDummy,0.92,0.895
+CelebA,deterministic,InfoFair,0.63,0.612
+CelebA,deterministic,ThresholdOptimizer,0.058,67.189
+CelebA,randomized,Adversarial,0.521,1.184
+CelebA,randomized,CMI,0.801,2.365
+CelebA,randomized,FERMI,0.682,2.47
+CelebA,randomized,FR-Train,0.579,2.401
+CelebA,randomized,FairDRO,0.824,3.295
+CelebA,randomized,FairDummy,0.764,2.045
+CelebA,randomized,FairProjection,0.777,2.755
+CelebA,randomized,InfoFair,0.295,2.487

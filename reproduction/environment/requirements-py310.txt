@@ -1,0 +1,18 @@
+# Second stack on which the package was verified (Linux x86-64, Python 3.10.12, CPU):
+# scripts/reproduce_from_results.sh reproduces every shipped table and plot point exactly, and
+# scripts/smoke_test.sh retrains COMPAS fold 0 (see README, "Reproducibility").
+#   python3.10 -m venv .venv && source .venv/bin/activate
+#   pip install -r environment/requirements-py310.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+fairlearn==0.14.0
+matplotlib==3.10.9
+seaborn==0.13.2
+folktables==0.0.12
+nbformat==5.11.1
+ipython==8.39.0
+# only to compute the CelebA image embeddings
+torchvision==0.18.1

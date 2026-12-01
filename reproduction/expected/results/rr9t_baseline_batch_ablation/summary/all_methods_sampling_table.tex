@@ -1,0 +1,22 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+ & & \multicolumn{3}{c}{Randomized, CMI $\le$} & \multicolumn{3}{c}{Decision rules, CMI $\le$} \\
+Method & Sample for the dependence estimate & 0.001 & 0.0025 & 0.005 & 0.01 & 0.025 & 0.05 \\
+\midrule
+CMI & 2,048-row minibatch & 0.033 & 0.089 & 0.129 & 0.009 & 0.074 & 0.319 \\
+CMI & 32,768 rows & 0.098 & 0.131 & 0.135 & 0.106 & 0.333 & 0.343 \\
+CMI & stratified, $\ge$32 per cell & 0.082 & 0.125 & 0.135 & 0.087 & 0.318 & 0.345 \\
+\addlinespace
+FR-Train-style & 2,048-row minibatch & 0.000 & 0.135 & 0.144 & 0.000 & 0.348 & 0.350 \\
+FR-Train-style & 32,768 rows & 0.000 & 0.136 & 0.144 & 0.000 & 0.348 & 0.350 \\
+FR-Train-style & stratified, $\ge$32 per cell & 0.000 & 0.137 & 0.144 & 0.000 & 0.348 & 0.350 \\
+\addlinespace
+FERMI & 2,048-row minibatch & -- & 0.133 & 0.138 & -- & 0.331 & 0.343 \\
+FERMI & 32,768 rows & -- & 0.135 (2/5) & 0.137 & -- & 0.323 (1/5) & 0.345 \\
+FERMI & stratified, $\ge$32 per cell & -- & 0.135 (2/5) & 0.137 & -- & -- & 0.344 \\
+\addlinespace
+Adversarial-style & 2,048-row minibatch & 0.000 & 0.000 & 0.146 & 0.000 & 0.336 & 0.366 \\
+Adversarial-style & 32,768 rows & 0.011 & 0.134 & 0.151 & 0.098 & 0.353 & 0.355 \\
+Adversarial-style & stratified, $\ge$32 per cell & 0.001 & 0.053 & 0.153 & 0.073 & 0.355 & 0.364 \\
+\bottomrule
+\end{tabular}

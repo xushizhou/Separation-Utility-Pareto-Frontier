@@ -1,0 +1,32 @@
+% From reproduction/, run: pdflatex -output-directory=paper_files extras/figures.tex
+\documentclass[11pt]{article}
+\usepackage[paperwidth=8.5in,paperheight=9.1in,margin=0.55in]{geometry}
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\providecommand{\paneldir}{paper_files/revisions/}
+
+\newcommand{\panelrow}[2]{%
+  \includegraphics[width=.493\linewidth]{\paneldir#1.pdf}\hfill
+  \includegraphics[width=.493\linewidth]{\paneldir#2.pdf}\par}
+\newcommand{\paperfigure}[4]{%
+  {\sffamily\Large\bfseries Figure #1. #2\par}\medskip
+  \panelrow{#3_mi_rand}{#3_mi_det}
+  \panelrow{#3_sel_rand}{#3_sel_det}
+  \panelrow{#3_acc_rand}{#3_roc_rand}
+  \includegraphics[width=\linewidth]{\paneldir#3_shared_legend.pdf}\par\medskip
+  {\small The top row shows trained candidates and the middle row shows
+  validation-selected revealed mixtures, evaluated on the test folds.
+  Randomized policies appear on the left and decision rules on the right.
+  #4\par}\clearpage}
+\newcommand{\binarymetrics}{The bottom row shows expected accuracy and AUROC against the equalized-odds gap.}
+
+\begin{document}
+\paperfigure{1}{Bank}{Bank}{\binarymetrics}
+\paperfigure{2}{CelebA}{CelebA}{\binarymetrics}
+\paperfigure{3}{Adult}{Adult}{\binarymetrics}
+\paperfigure{4}{COMPAS}{COMPAS}{\binarymetrics}
+\paperfigure{5}{ACSOccupation-Large}{ACS_large}{The bottom row shows expected accuracy and macro-AUROC against sampled-label CMI.}
+\end{document}

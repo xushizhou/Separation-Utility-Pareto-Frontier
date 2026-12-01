@@ -1,0 +1,1654 @@
+{
+  "flips": [
+    {
+      "dataset": "ACS",
+      "policy": "deterministic",
+      "pairs": 36,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "ACS",
+      "policy": "randomized",
+      "pairs": 6,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "ACS-large",
+      "policy": "deterministic",
+      "pairs": 6,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "ACS-large",
+      "policy": "randomized",
+      "pairs": 10,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "Adult",
+      "policy": "deterministic",
+      "pairs": 55,
+      "flips": 1,
+      "max_raw_gap": 6.104786809992479e-06
+    },
+    {
+      "dataset": "Adult",
+      "policy": "randomized",
+      "pairs": 45,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "Bank",
+      "policy": "deterministic",
+      "pairs": 66,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "Bank",
+      "policy": "randomized",
+      "pairs": 55,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "COMPAS",
+      "policy": "deterministic",
+      "pairs": 45,
+      "flips": 1,
+      "max_raw_gap": 5.230004377159824e-06
+    },
+    {
+      "dataset": "COMPAS",
+      "policy": "randomized",
+      "pairs": 36,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "CelebA",
+      "policy": "deterministic",
+      "pairs": 28,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    },
+    {
+      "dataset": "CelebA",
+      "policy": "randomized",
+      "pairs": 28,
+      "flips": 0,
+      "max_raw_gap": 0.0
+    }
+  ],
+  "attainment_changes": [
+    {
+      "dataset": "COMPAS",
+      "method": "Adversarial-style",
+      "policy": "deterministic",
+      "folds": 5,
+      "raw": 0.4,
+      "corrected": 0.8
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "CMI",
+      "policy": "deterministic",
+      "folds": 5,
+      "raw": 0.4,
+      "corrected": 0.8
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "ExpGrad (Fairlearn)",
+      "policy": "deterministic",
+      "folds": 2,
+      "raw": 0.0,
+      "corrected": 0.5
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FERMI",
+      "policy": "deterministic",
+      "folds": 4,
+      "raw": 0.5,
+      "corrected": 0.75
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FR-Train-style",
+      "policy": "randomized",
+      "folds": 5,
+      "raw": 0.4,
+      "corrected": 0.6
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairDRO-style",
+      "policy": "deterministic",
+      "folds": 4,
+      "raw": 0.5,
+      "corrected": 0.75
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairDummy-style",
+      "policy": "deterministic",
+      "folds": 5,
+      "raw": 0.2,
+      "corrected": 0.4
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairDummy-style",
+      "policy": "randomized",
+      "folds": 5,
+      "raw": 0.4,
+      "corrected": 0.6
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "InfoFair-style",
+      "policy": "deterministic",
+      "folds": 5,
+      "raw": 0.2,
+      "corrected": 0.4
+    },
+    {
+      "dataset": "ACS",
+      "method": "InfoFair-style",
+      "policy": "randomized",
+      "folds": 5,
+      "raw": 0.8,
+      "corrected": 1.0
+    }
+  ],
+  "cmi": [
+    {
+      "dataset": "COMPAS",
+      "policy": "deterministic",
+      "raw": 0.00091166019787608,
+      "bias": 0.00075757575757568,
+      "corrected": 0.00015408444030036,
+      "share": 0.8309847894430679,
+      "half_sample": 0.0007116884499987257,
+      "acc": 0.6181818181818182,
+      "folds": 5
+    },
+    {
+      "dataset": "COMPAS",
+      "policy": "randomized",
+      "raw": 0.0008343942468936917,
+      "bias": 0.00010322801033055323,
+      "corrected": 0.0007311662365631114,
+      "share": 0.12371610987833823,
+      "half_sample": 0.0001027611245063964,
+      "acc": 0.5610783100128174,
+      "folds": 5
+    },
+    {
+      "dataset": "Adult",
+      "policy": "deterministic",
+      "raw": 0.00025499278054829484,
+      "bias": 0.0001535390756947,
+      "corrected": 0.0001014537048535338,
+      "share": 0.6021310696112833,
+      "half_sample": 0.00015399701155425772,
+      "acc": 0.7909719023491478,
+      "folds": 5
+    },
+    {
+      "dataset": "Adult",
+      "policy": "randomized",
+      "raw": 0.00065838351419362,
+      "bias": 2.1674743424248407e-05,
+      "corrected": 0.00063670877076938,
+      "share": 0.032921151512724865,
+      "half_sample": 2.0936921159647293e-05,
+      "acc": 0.7155508279800415,
+      "folds": 5
+    },
+    {
+      "dataset": "Bank",
+      "policy": "deterministic",
+      "raw": 0.00050129466045052,
+      "bias": 0.00011059255512556,
+      "corrected": 0.0003907021053249,
+      "share": 0.22061387014609138,
+      "half_sample": 0.00011188652568164216,
+      "acc": 0.9029660715865555,
+      "folds": 5
+    },
+    {
+      "dataset": "Bank",
+      "policy": "randomized",
+      "raw": 0.0005288270062682595,
+      "bias": 2.3621197667944895e-05,
+      "corrected": 0.0005052058086003135,
+      "share": 0.04466715464217897,
+      "half_sample": 2.4591625148085105e-05,
+      "acc": 0.8650822520256043,
+      "folds": 5
+    },
+    {
+      "dataset": "CelebA",
+      "policy": "deterministic",
+      "raw": 0.0008337907093378999,
+      "bias": 2.4679292595162172e-05,
+      "corrected": 0.0008091114167427,
+      "share": 0.029598905719109787,
+      "half_sample": 2.6184116881605267e-05,
+      "acc": 0.8325658107769363,
+      "folds": 5
+    },
+    {
+      "dataset": "CelebA",
+      "policy": "randomized",
+      "raw": 0.0008013347247296,
+      "bias": 9.839753692423408e-06,
+      "corrected": 0.00079149497103716,
+      "share": 0.012279205416617513,
+      "half_sample": 9.291299230679507e-06,
+      "acc": 0.7855345129966735,
+      "folds": 5
+    },
+    {
+      "dataset": "ACS",
+      "policy": "deterministic",
+      "raw": 0.00030687158459369,
+      "bias": 0.0,
+      "corrected": 0.00030687158459369,
+      "share": 0.0,
+      "half_sample": -3.511151725557049e-07,
+      "acc": 0.20108677654850604,
+      "folds": 5
+    },
+    {
+      "dataset": "ACS",
+      "policy": "randomized",
+      "raw": 0.00073034995816916,
+      "bias": 0.000266654360831,
+      "corrected": 0.0004636955973381401,
+      "share": 0.3651049169626143,
+      "half_sample": 0.0002962016433220258,
+      "acc": 0.08275768539468001,
+      "folds": 5
+    },
+    {
+      "dataset": "ACS-large",
+      "policy": "deterministic",
+      "raw": NaN,
+      "bias": NaN,
+      "corrected": NaN,
+      "share": NaN,
+      "half_sample": NaN,
+      "acc": NaN,
+      "folds": 0
+    },
+    {
+      "dataset": "ACS-large",
+      "policy": "randomized",
+      "raw": 0.0009122136019121801,
+      "bias": 0.00019921027400420004,
+      "corrected": 0.00071300332790792,
+      "share": 0.21838117036033655,
+      "half_sample": 0.00020450766090237415,
+      "acc": 0.10625326951425858,
+      "folds": 5
+    }
+  ],
+  "groups": [
+    {
+      "dataset": "COMPAS",
+      "policy": "D",
+      "points": 37,
+      "raw": 0.0011338938875973,
+      "bias": 0.0009469696969696,
+      "half": 0.0009421845383720628,
+      "hard": 0.000946969696969697,
+      "share": 0.8351484273155498,
+      "negative": 0.40540540540540543,
+      "screen": 1.0,
+      "formula_half_ratio": 1.005078791258669,
+      "hard_over_bias": 1.0000000000001024
+    },
+    {
+      "dataset": "COMPAS",
+      "policy": "R",
+      "points": 45,
+      "raw": 0.0007037670870353,
+      "bias": 0.0001044446790703,
+      "half": 0.00010147501687073346,
+      "hard": 0.000946969696969697,
+      "share": 0.16416634271205258,
+      "negative": 0.08888888888888889,
+      "screen": 1.0,
+      "formula_half_ratio": 1.0292649589144638,
+      "hard_over_bias": 9.066710773579066
+    },
+    {
+      "dataset": "Adult",
+      "policy": "D",
+      "points": 50,
+      "raw": 0.0001497378375015,
+      "bias": 0.0001535390756947,
+      "half": 0.0001539732663352411,
+      "hard": 0.00015353907569476432,
+      "share": 0.9418532541477549,
+      "negative": 0.48,
+      "screen": 1.0,
+      "formula_half_ratio": 1.0028278836418454,
+      "hard_over_bias": 1.000000000000419
+    },
+    {
+      "dataset": "Adult",
+      "policy": "R",
+      "points": 50,
+      "raw": 0.00028956818655,
+      "bias": 2.5053054341146392e-05,
+      "half": 2.583512908310881e-05,
+      "hard": 0.00015353907569476432,
+      "share": 0.10614836783582648,
+      "negative": 0.22,
+      "screen": 1.0,
+      "formula_half_ratio": 1.0312167423306133,
+      "hard_over_bias": 6.128557165287281
+    },
+    {
+      "dataset": "Bank",
+      "policy": "D",
+      "points": 54,
+      "raw": 0.00043870907006680004,
+      "bias": 0.0001105950011059,
+      "half": 0.00010708705374105288,
+      "hard": 0.00011059500110595002,
+      "share": 0.25211257168033147,
+      "negative": 0.09259259259259259,
+      "screen": 1.0,
+      "formula_half_ratio": 1.032757903428081,
+      "hard_over_bias": 1.000000000000452
+    },
+    {
+      "dataset": "Bank",
+      "policy": "R",
+      "points": 47,
+      "raw": 0.0005132383586915,
+      "bias": 2.4370694714837305e-05,
+      "half": 2.3731090347208773e-05,
+      "hard": 0.00011059500110595002,
+      "share": 0.03788696153598135,
+      "negative": 0.0425531914893617,
+      "screen": 0.9787234042553191,
+      "formula_half_ratio": 1.0269521694229176,
+      "hard_over_bias": 4.5380323540230405
+    },
+    {
+      "dataset": "CelebA",
+      "policy": "D",
+      "points": 23,
+      "raw": 0.0006653232665733,
+      "bias": 2.4679170779861795e-05,
+      "half": 2.4090833716750027e-05,
+      "hard": 2.4679170779861795e-05,
+      "share": 0.03709350329347432,
+      "negative": 0.043478260869565216,
+      "screen": 1.0,
+      "formula_half_ratio": 1.0244216148776415,
+      "hard_over_bias": 1.0
+    },
+    {
+      "dataset": "CelebA",
+      "policy": "R",
+      "points": 32,
+      "raw": 0.0007339582238272,
+      "bias": 9.965757949186865e-06,
+      "half": 9.707683503591969e-06,
+      "hard": 2.4679170779861795e-05,
+      "share": 0.011868308515124456,
+      "negative": 0.0,
+      "screen": 1.0,
+      "formula_half_ratio": 1.0265845549558146,
+      "hard_over_bias": 2.476396768383828
+    },
+    {
+      "dataset": "ACSOccupation",
+      "policy": "D",
+      "points": 6,
+      "raw": 0.00083622728181585,
+      "bias": 0.0,
+      "half": 2.957870236895977e-06,
+      "hard": 2.9485963723940696,
+      "share": 0.0,
+      "negative": 0.0,
+      "screen": 0.0,
+      "formula_half_ratio": null,
+      "hard_over_bias": null
+    },
+    {
+      "dataset": "ACSOccupation",
+      "policy": "R",
+      "points": 13,
+      "raw": 0.0007698580668765,
+      "bias": 0.0001863098543475,
+      "half": 0.00020451806436533993,
+      "hard": 2.9514563106796117,
+      "share": 0.24334773962446754,
+      "negative": 0.0,
+      "screen": 0.0,
+      "formula_half_ratio": 1.0977307941204144,
+      "hard_over_bias": 15841.654329108307
+    },
+    {
+      "dataset": "ACSOccupation-Large",
+      "policy": "R",
+      "points": 7,
+      "raw": 0.0009113753262538,
+      "bias": 0.0001944506981793,
+      "half": 0.00019900941061125278,
+      "hard": 0.013194673518637475,
+      "share": 0.21031089376095224,
+      "negative": 0.0,
+      "screen": 0.0,
+      "formula_half_ratio": 1.0234440527837512,
+      "hard_over_bias": 67.85613855945567
+    }
+  ],
+  "feasible": [
+    {
+      "dataset": "COMPAS",
+      "method": "Adversarial-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.4,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "Adversarial-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "CMI",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.4,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "CMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.6,
+      "attain_corrected": 0.6
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "ERM (X)",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "ERM (X)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "ERM (X,Z)",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "ERM (X,Z)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "ExpGrad (Fairlearn)",
+      "policy": "deterministic",
+      "feasible": 2,
+      "of": 5,
+      "attain_raw": 0.0,
+      "attain_corrected": 0.5
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "ExpGrad (soft mix.)",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FERMI",
+      "policy": "deterministic",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 0.5,
+      "attain_corrected": 0.75
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FERMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FR-Train-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FR-Train-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.4,
+      "attain_corrected": 0.6
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairDRO-style",
+      "policy": "deterministic",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 0.5,
+      "attain_corrected": 0.75
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairDRO-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.4,
+      "attain_corrected": 0.4
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairDummy-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.2,
+      "attain_corrected": 0.4
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairDummy-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.4,
+      "attain_corrected": 0.6
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairProjection",
+      "policy": "deterministic",
+      "feasible": 2,
+      "of": 5,
+      "attain_raw": 0.5,
+      "attain_corrected": 0.5
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "FairProjection",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.4,
+      "attain_corrected": 0.4
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "InfoFair-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.2,
+      "attain_corrected": 0.4
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "InfoFair-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "COMPAS",
+      "method": "TO (Fairlearn)",
+      "policy": "deterministic",
+      "feasible": 1,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "Adversarial-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "Adversarial-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "CMI",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "CMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "ERM (X)",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "ERM (X)",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "ERM (X,Z)",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "Adult",
+      "method": "ERM (X,Z)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "Adult",
+      "method": "ExpGrad (Fairlearn)",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "ExpGrad (soft mix.)",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FERMI",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Adult",
+      "method": "FERMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FR-Train-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FR-Train-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FairDRO-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FairDRO-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FairDummy-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FairDummy-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FairProjection",
+      "policy": "deterministic",
+      "feasible": 2,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "FairProjection",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.6,
+      "attain_corrected": 0.6
+    },
+    {
+      "dataset": "Adult",
+      "method": "InfoFair-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "InfoFair-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Adult",
+      "method": "TO (Fairlearn)",
+      "policy": "deterministic",
+      "feasible": 3,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "Adversarial-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "Adversarial-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "CMI",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "CMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "ERM (X)",
+      "policy": "deterministic",
+      "feasible": 3,
+      "of": 5,
+      "attain_raw": 0.6666666666666666,
+      "attain_corrected": 0.6666666666666666
+    },
+    {
+      "dataset": "Bank",
+      "method": "ERM (X)",
+      "policy": "randomized",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "ERM (X,Z)",
+      "policy": "deterministic",
+      "feasible": 2,
+      "of": 5,
+      "attain_raw": 0.5,
+      "attain_corrected": 0.5
+    },
+    {
+      "dataset": "Bank",
+      "method": "ERM (X,Z)",
+      "policy": "randomized",
+      "feasible": 3,
+      "of": 5,
+      "attain_raw": 0.6666666666666666,
+      "attain_corrected": 0.6666666666666666
+    },
+    {
+      "dataset": "Bank",
+      "method": "ExpGrad (Fairlearn)",
+      "policy": "deterministic",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "ExpGrad (soft mix.)",
+      "policy": "randomized",
+      "feasible": 1,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "FERMI",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "FERMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "FR-Train-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "FR-Train-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "FairDRO-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "FairDRO-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "FairDummy-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "FairDummy-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "FairProjection",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "FairProjection",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "Bank",
+      "method": "InfoFair-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "InfoFair-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "Bank",
+      "method": "TO (Fairlearn)",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "CelebA",
+      "method": "Adversarial-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "CelebA",
+      "method": "Adversarial-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "CelebA",
+      "method": "CMI",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 0.8
+    },
+    {
+      "dataset": "CelebA",
+      "method": "CMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.6,
+      "attain_corrected": 0.6
+    },
+    {
+      "dataset": "CelebA",
+      "method": "ERM (X)",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "CelebA",
+      "method": "ERM (X)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "CelebA",
+      "method": "ERM (X,Z)",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "CelebA",
+      "method": "ERM (X,Z)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "CelebA",
+      "method": "ExpGrad (Fairlearn)",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "CelebA",
+      "method": "ExpGrad (soft mix.)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FERMI",
+      "policy": "deterministic",
+      "feasible": 1,
+      "of": 5,
+      "attain_raw": 0.0,
+      "attain_corrected": 0.0
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FERMI",
+      "policy": "randomized",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FR-Train-style",
+      "policy": "deterministic",
+      "feasible": 2,
+      "of": 5,
+      "attain_raw": 0.5,
+      "attain_corrected": 0.5
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FR-Train-style",
+      "policy": "randomized",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FairDRO-style",
+      "policy": "deterministic",
+      "feasible": 2,
+      "of": 5,
+      "attain_raw": 0.5,
+      "attain_corrected": 0.5
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FairDRO-style",
+      "policy": "randomized",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 0.75,
+      "attain_corrected": 0.75
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FairDummy-style",
+      "policy": "deterministic",
+      "feasible": 3,
+      "of": 5,
+      "attain_raw": 0.3333333333333333,
+      "attain_corrected": 0.3333333333333333
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FairDummy-style",
+      "policy": "randomized",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 0.75,
+      "attain_corrected": 0.75
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FairProjection",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "CelebA",
+      "method": "FairProjection",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.6,
+      "attain_corrected": 0.6
+    },
+    {
+      "dataset": "CelebA",
+      "method": "InfoFair-style",
+      "policy": "deterministic",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 0.75,
+      "attain_corrected": 0.75
+    },
+    {
+      "dataset": "CelebA",
+      "method": "InfoFair-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "CelebA",
+      "method": "TO (Fairlearn)",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "Adversarial-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "Adversarial-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "CMI",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "CMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "ERM (X)",
+      "policy": "deterministic",
+      "feasible": 1,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "ERM (X)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS",
+      "method": "ERM (X,Z)",
+      "policy": "deterministic",
+      "feasible": 1,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "ERM (X,Z)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS",
+      "method": "FERMI",
+      "policy": "deterministic",
+      "feasible": 1,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "FERMI",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS",
+      "method": "FR-Train-style",
+      "policy": "deterministic",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "FR-Train-style",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS",
+      "method": "FairDRO-style",
+      "policy": "deterministic",
+      "feasible": 4,
+      "of": 5,
+      "attain_raw": 0.5,
+      "attain_corrected": 0.5
+    },
+    {
+      "dataset": "ACS",
+      "method": "FairDRO-style",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS",
+      "method": "FairProjection",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS",
+      "method": "FairProjection",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS",
+      "method": "InfoFair-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "InfoFair-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 0.8,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "Uniform random",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS",
+      "method": "Uniform random",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "Adversarial-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "Adversarial-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "CMI",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "CMI",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "ERM (X)",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "ERM (X)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "ERM (X,Z)",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "ERM (X,Z)",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "FERMI",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "FERMI",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "FR-Train-style",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "FR-Train-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "FairDRO-style",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "FairDRO-style",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "FairProjection",
+      "policy": "deterministic",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "FairProjection",
+      "policy": "randomized",
+      "feasible": 0,
+      "of": 5,
+      "attain_raw": NaN,
+      "attain_corrected": NaN
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "InfoFair-style",
+      "policy": "deterministic",
+      "feasible": 1,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "InfoFair-style",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "Uniform random",
+      "policy": "deterministic",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    },
+    {
+      "dataset": "ACS-large",
+      "method": "Uniform random",
+      "policy": "randomized",
+      "feasible": 5,
+      "of": 5,
+      "attain_raw": 1.0,
+      "attain_corrected": 1.0
+    }
+  ],
+  "one_hot_check": {
+    "binary_one_hot_points": 139,
+    "max_rel_dev_from_hard_count": 4.5219383792982626e-13
+  }
+}
