@@ -2,27 +2,25 @@
 
 Shizhou Xu. Accepted for publication in *Transactions on Machine Learning Research*.
 
-[Preprint (arXiv:2602.04408)](https://arxiv.org/abs/2602.04408) · [Figures 1–5 (PDF)](figures.pdf) · [Tagged code and results (paper-v1.1)](https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/tree/paper-v1.1)
+[Preprint (arXiv:2602.04408)](https://arxiv.org/abs/2602.04408) · [Figures 1–5 (PDF)](figures.pdf)
 
-## Paper overview
+## Theory
 
-For a prediction $U$, true label $Y$, and sensitive attribute $Z$, the paper measures predictive utility by $I(U;Y)$ and separation violation by conditional mutual information (CMI), $I(U;Z\mid Y)$. Zero CMI is equivalent to equalized odds, which requires the same prediction distribution across groups within each true class. When a rule is drawn independently of the example and its identity is disclosed, the population frontier is the concave closure of the deterministic frontier. Some fairness budgets admit an optimal deterministic predictor. At others, attaining the best utility may require revealed randomization.
+The separation–utility frontier gives the best predictive utility at each fairness budget. We measure utility by the mutual information $I(U;Y)$ between a prediction $U$ and the true label $Y$. The budget limits how much the prediction reveals about group membership $Z$ given $Y$, measured by the conditional mutual information (CMI) $I(U;Z\mid Y)$. Zero CMI means that predictions have the same distribution across groups within each true class (equalized odds).
 
-## Experimental results
+Under *revealed randomization*, a predictor draws a rule independently of the example and reports which rule it used. We prove that the resulting frontier is the concave closure of the deterministic frontier. Every point on it can be approached by mixing at most two deterministic rules. Some budgets already admit an optimal deterministic rule, while others may require randomization. We also give conditions under which improving on the best predictor that omits $Z$ requires a positive separation violation.
 
-The experiments evaluate a soft-count CMI training penalty on Adult, COMPAS, Bank, CelebA, and two ACSOccupation tasks with 20 occupation classes and nine sensitive groups. The curves show the trade-offs observed among each method’s trained models and their mixtures. For the mixture curves, validation data select up to two models and their weights in each split. The plotted coordinates are mean test violation and utility at budgets feasible in all five splits.
+## Experiments
 
-On Adult, the randomized CMI policies selected by validation accuracy at a CMI budget of 0.001 nats had mean test CMI of **0.000658 nats for the sampled class label** and **0.043599 nats for the binned probability score**. The scores retained group information conditional on the true label even though the sampled labels had very small CMI.
+We use CMI as a training penalty, estimating it for a sampled label directly from the model’s class probabilities. We evaluate the method on Adult, COMPAS, Bank, CelebA, and two ACSOccupation tasks. The curves show the trade-offs observed on held-out data among the trained models and their mixtures. We use validation data to choose the mixtures.
 
-| Result in the paper | Repository files |
-| --- | --- |
-| Section 4, model sweeps and revealed mixtures | [Plot coordinates by dataset](reproduction/expected/results/manuscript_figures/tables) · [Mixture vertices (CSV)](reproduction/expected/results/manuscript_figures/tables/validation_closure_vertices.csv) |
-| Appendix, operating points at a validation CMI budget of 0.001 nats | [Tables by dataset](reproduction/expected/results/manuscript_figures/rr9t3_paper_cmi/main_tables) |
-| Appendix, sampled-label and bias-corrected binned-score CMI | [Estimates by dataset and method (CSV, in thousandths of a nat)](reproduction/expected/results/manuscript_figures/rr9t3_paper_cmi/score_distribution_check.csv) |
+- On **Bank**, predictive utility fell sharply as the equalized-odds violation approached zero. The decline was more gradual on **Adult** and **COMPAS**. [Trade-off curves by dataset](reproduction/expected/results/manuscript_figures/tables)
+- On **Adult**, sampled labels revealed little about group membership conditional on the true label, even though the underlying probability scores still differed across groups. For the selected CMI models, mean test CMI was 0.00066 nats for sampled labels and 0.044 nats for binned scores. [Label and score estimates](reproduction/expected/results/manuscript_figures/rr9t3_paper_cmi/score_distribution_check.csv)
+- On **ACSOccupation-Large** (20 occupation classes and nine racial groups), models trained with the CMI penalty retained more information about occupation in their sampled labels than the adversarial and FR-Train baselines did at a validation CMI budget of 0.001 nats. Both baselines achieved higher utility over parts of the curve at looser budgets. [Figure 5](figures.pdf#page=5) · [Results by budget](reproduction/expected/results/rr9t_baseline_batch_ablation/summary/validation_selected.csv)
 
 ## Reproduce Figures 1–5 and the appendix tables
 
-The following commands regenerate the figures and tables from the saved experiment results using Python 3.12 and Bash on a CPU.
+To regenerate the figures and tables from the saved results, run these commands with Python 3.12 and Bash.
 
 ```bash
 git clone https://github.com/xushizhou/Separation-Utility-Pareto-Frontier.git
@@ -33,9 +31,7 @@ python -m pip install -r environment/requirements-figures.txt
 bash scripts/reproduce_from_results.sh
 ```
 
-The script writes the PDF panels and LaTeX tables to `reproduction/paper_files/revisions/` and checks the numerical outputs against 32 reference files. A successful run reports `32/32 files match expected/`.
-
-For dataset preparation, retraining a single COMPAS fold, and running the full experiments, see the [reproduction guide](reproduction/README.md).
+For dataset setup and model training, see the [reproduction guide](reproduction/README.md).
 
 ## Citation
 
