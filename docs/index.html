@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="author" content="Shizhou Xu">
+  <meta name="description" content="Online supplement to Shizhou Xu’s TMLR paper on equalized odds and predictive utility, with interactive figures and reproducible experimental results.">
+  <title>Separation-Utility Pareto Frontier | Online supplement</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script type="module" src="reader.js?v=3"></script>
+</head>
+<body>
+  <a class="skip" href="#article">Skip to article</a>
+  <main id="article">
+    <article class="manuscript" aria-labelledby="paper-title">
+      <header>
+        <div class="running-head">
+          <span>Online supplement</span>
+          <span>Accepted for publication in <cite>Transactions on Machine Learning Research</cite></span>
+        </div>
+        <div class="title-block">
+          <h1 id="paper-title">Separation-Utility Pareto Frontier: <span>An <span class="title-term">Information-Theoretic</span> Characterization</span></h1>
+          <p class="author">Shizhou Xu</p>
+          <p class="affiliation">Department of Mathematics, University of California, Davis</p>
+          <ul class="resources" aria-label="Publication and research materials">
+            <li><a href="https://arxiv.org/abs/2602.04408">Preprint (arXiv:2602.04408)</a></li>
+            <li><a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/figures.pdf">Paper figures (PDF)</a></li>
+            <li><a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier">Code and data (GitHub)</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <p class="introduction">How much information about the true outcome can a prediction retain at a given equalized-odds budget? The figures below illustrate the population result and let readers inspect the trained models, validation-selected mixtures, and held-out estimates reported in the paper.</p>
+
+      <nav class="contents" aria-label="Contents">
+        <a href="#paper">Population frontier</a>
+        <a href="#findings">Experimental findings</a>
+        <a href="#explorer">Mixture curves</a>
+        <a href="#scores">Labels and scores</a>
+        <a href="#availability">Data and code</a>
+      </nav>
+
+      <p id="data-error" role="alert" hidden>The figure data could not be loaded. Reload this page or consult the <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/tree/main/reproduction/expected/results/manuscript_figures/tables">saved result tables</a>.</p>
+      <noscript><p>The figures are interactive with JavaScript enabled. A <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/figures.pdf">PDF of the paper figures</a> is also available.</p></noscript>
+
+      <section class="paper-section" id="paper" aria-labelledby="theory-title">
+        <h2 id="theory-title">Population frontier</h2>
+        <p>Let <i>U</i> denote the reported prediction, <i>Y</i> the true label, and <i>Z</i> the sensitive attribute. Separation violation <i>v</i> and predictive utility <i>u</i> are measured in nats.</p>
+        <div class="equation">
+          <math aria-label="v of U equals the conditional mutual information between U and Z given Y">
+            <mrow><mi>v</mi><mo>(</mo><mi>U</mi><mo>)</mo><mo>=</mo><mi>I</mi><mo>(</mo><mi>U</mi><mo>;</mo><mi>Z</mi><mo>∣</mo><mi>Y</mi><mo>)</mo><mo>,</mo></mrow>
+          </math>
+          <math aria-label="u of U equals the mutual information between U and Y">
+            <mrow><mi>u</mi><mo>(</mo><mi>U</mi><mo>)</mo><mo>=</mo><mi>I</mi><mo>(</mo><mi>U</mi><mo>;</mo><mi>Y</mi><mo>)</mo><mo>.</mo></mrow>
+          </math>
+        </div>
+        <p>Zero violation means equalized odds. Under <em>revealed randomization</em>, the predictor chooses a rule independently of the example and reports the chosen rule alongside its prediction. The resulting frontier is the concave closure of the deterministic frontier. Mixing at most two deterministic rules can approach any point on it. Some budgets already admit an optimal deterministic rule.</p>
+
+        <figure class="paper-figure" aria-labelledby="mix-title">
+          <div class="mix-body">
+            <svg id="mix-chart" viewBox="0 0 450 188" role="img" aria-label="Validation utility and separation violation of a mixture of two Bank decision rules"></svg>
+            <div class="figure-settings">
+              <div class="range-label"><label for="mix">Probability of rule B</label><output id="mix-percent" for="mix">50%</output></div>
+              <input id="mix" type="range" min="0" max="100" step="1" value="50">
+              <dl class="estimates">
+                <div><dt>Validation CMI</dt><dd><span id="mix-cmi">…</span> nats</dd></div>
+                <div><dt>Validation MI</dt><dd><span id="mix-mi">…</span> nats</dd></div>
+              </dl>
+            </div>
+          </div>
+          <figcaption><strong>Figure S1.</strong> <span id="mix-title">Revealed mixtures of two Bank decision rules.</span> Rules A and B have CMI penalty weights of 0.7 and 0.4. The filled point gives their mixture on the first validation split at the selected probability of B. <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/expected/results/manuscript_figures/tables/validation_closure_vertices.csv">Mixture vertices (CSV)</a>.</figcaption>
+        </figure>
+        <details class="method-note"><summary>Strict trade-offs and bounded statistical queries</summary>
+          <p>Suppose the features <i>X</i> and group membership <i>Z</i> are conditionally independent given <i>Y</i>, and the product of the label and group marginals is absolutely continuous with respect to their joint law. Then any utility gain over the best predictor using <i>X</i> alone requires positive separation violation.</p>
+          <p>At violation <i>v</i>, the mean over labels of the absolute conditional covariance is at most √(2<i>v</i>) for every pair of queries of the prediction and group membership that are bounded in magnitude by one and centered given the true label.</p>
+        </details>
+      </section>
+
+      <section class="paper-section" id="findings" aria-labelledby="findings-title">
+        <h2 id="findings-title">Experimental findings</h2>
+        <figure class="paper-figure" aria-labelledby="finding-title">
+          <div class="controls finding-controls">
+            <div class="field"><label for="finding">Finding</label><select id="finding"></select></div>
+            <div class="field"><label for="finding-choice" id="choice-label">Comparison</label><select id="finding-choice"></select></div>
+          </div>
+          <h3 id="finding-title"></h3>
+          <p id="finding-note"></p>
+          <svg id="finding-chart" role="group" aria-labelledby="finding-title" aria-describedby="finding-caption"></svg>
+          <div id="finding-legend" class="legend" aria-label="Chart legend"></div>
+          <output id="finding-point" aria-live="polite"></output>
+          <figcaption id="finding-caption"><strong>Figure S2.</strong> <span id="finding-protocol"></span> <a id="finding-source">Source data (CSV)</a>.</figcaption>
+          <details class="method-note"><summary>Show plotted values</summary>
+            <div class="table-scroll"><table class="readout" id="finding-values"><caption class="sr-only">Numerical values for the displayed figure</caption><thead></thead><tbody></tbody></table></div>
+          </details>
+        </figure>
+      </section>
+
+      <section class="paper-section" id="explorer" aria-labelledby="explorer-title">
+        <h2 id="explorer-title">Validation-selected mixture curves</h2>
+        <p>The curves in Section 4 of the paper describe the models trained in each method’s parameter sweep and their revealed mixtures. Within each split, the validation data determine the mixture at a given fairness budget. Figure S3 shows the utility and violation of that choice on held-out test data. The adjustable budget therefore constrains validation CMI, and test CMI can exceed it.</p>
+
+        <figure class="paper-figure" aria-labelledby="chart-title">
+          <div class="controls">
+            <div class="field"><label for="dataset">Dataset</label><select id="dataset"></select></div>
+            <div class="field"><label for="policy">Prediction type</label><select id="policy"><option value="randomized">Sampled labels</option><option value="deterministic">Decision rules</option></select></div>
+            <div class="field"><label for="method">Method</label><select id="method"></select></div>
+            <div class="field"><label for="compare">Compare with</label><select id="compare"></select></div>
+          </div>
+          <div class="plot-meta">
+            <p id="task-note"></p>
+            <label class="checkbox"><input id="show-candidates" type="checkbox"> Show trained candidates</label>
+          </div>
+          <svg id="frontier-chart" role="img" aria-labelledby="chart-title" aria-describedby="chart-description"></svg>
+          <p id="chart-description" class="sr-only">Lines join held-out test coordinates in validation-budget order. The table gives numerical results at the selected budget.</p>
+          <div id="legend" class="legend" aria-label="Chart legend"></div>
+          <div class="budget-and-table">
+            <div class="figure-settings">
+              <div class="range-label"><label for="budget">Validation CMI budget</label><output id="budget-value" for="budget">0.001 nats</output></div>
+              <input id="budget" type="range" min="0" max="61" step="1" value="31">
+              <div class="range-ends" aria-hidden="true"><span>0 nats</span><span>1 nat</span></div>
+            </div>
+            <table class="readout">
+              <caption>Mean test results at the selected budget (nats)</caption>
+              <thead><tr><th scope="col">Method</th><th scope="col">Test CMI</th><th scope="col">Test MI</th></tr></thead>
+              <tbody id="budget-results"></tbody>
+            </table>
+          </div>
+          <figcaption><strong>Figure S3.</strong> <span id="chart-title">Held-out separation–utility curves.</span> Each line joins mean test coordinates across five outer splits. Filled markers identify the selected budget when all five splits are feasible. Open circles, when shown, represent individual trained parameter settings averaged across splits. <a id="source-data" href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/tree/main/reproduction/expected/results/manuscript_figures/tables">Plot coordinates (CSV)</a>.</figcaption>
+        </figure>
+        <details class="method-note"><summary>Validation and plotting protocol</summary>
+          <p>For each method, the experiment uses the upper envelope of validation utility to choose a revealed mixture of up to two trained candidates under the validation CMI budget. The construction includes the shared zero-penalty endpoint for methods that use it. Lines follow validation-budget order. The horizontal axis is linear near zero and logarithmic for larger values. The budget slider includes zero and then uses logarithmic steps.</p>
+          <p>For sampled labels, the quantities are computed in expectation from the class probabilities. For decision rules, the displayed methods use thresholded or argmax predictions.</p>
+        </details>
+      </section>
+
+      <section class="paper-section" id="scores" aria-labelledby="scores-title">
+        <h2 id="scores-title">Sampled labels and posterior scores</h2>
+        <p>The soft-count estimator averages predicted class probabilities within each label–group cell. Two groups can have the same mean probability within a true class while differing in the distribution of their scores. On Adult, the selected CMI policies have mean sampled-label CMI of 0.000658 nats and mean binned-score CMI of 0.043599 nats.</p>
+
+        <figure class="paper-figure" aria-labelledby="score-caption">
+          <div class="controls score-controls">
+            <div class="field"><label for="score-dataset">Binary dataset</label><select id="score-dataset"></select></div>
+            <div class="field"><label for="score-method">Policy method</label><select id="score-method"></select></div>
+          </div>
+          <div class="score-plot">
+            <span class="bar-label">Sampled class label</span><div class="bar-field" aria-hidden="true"><span id="label-bar"></span></div><span class="bar-value" id="label-value">…</span>
+            <span class="bar-label">Binned probability score</span><div class="bar-field" aria-hidden="true"><span id="score-bar"></span></div><span class="bar-value" id="score-value">…</span>
+            <div class="score-axis" aria-hidden="true"><span>0</span><span id="score-scale"></span></div>
+          </div>
+          <figcaption><strong>Figure S4.</strong> <span id="score-caption">CMI of a sampled class label and a binned probability score.</span> The score estimate uses ten equal-width bins of the positive-class probability with a leading-bias correction. Values are test means over feasible splits. Each split contributes one policy selected by validation accuracy at a CMI budget of 0.001 nats. <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/expected/results/manuscript_figures/rr9t3_paper_cmi/score_distribution_check.csv">Score estimates (CSV)</a>.</figcaption>
+        </figure>
+      </section>
+
+      <section class="paper-section" id="availability" aria-labelledby="availability-title">
+        <h2 id="availability-title">Data and code availability</h2>
+        <p>The repository includes the saved results, training code, and commands for regenerating the paper figures and tables. <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier#readme">Repository and citation</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/README.md">Reproduction guide</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/scripts/build_reader_data.py">Interactive figure data script</a>.</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
