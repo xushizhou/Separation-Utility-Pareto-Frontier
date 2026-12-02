@@ -16,6 +16,27 @@ def read_rows(path):
         yield from csv.DictReader(stream)
 
 
+def celeba_decision_rules():
+    """All deterministic CMI candidates from the first validation split in Figure 2."""
+    path = ROOT / "reproduction/results/rr9t_revision/CelebA/results.csv"
+    rules = []
+    for row in read_rows(path):
+        if (row["fold"], row["split"], row["policy"]) != ("0", "val", "deterministic"):
+            continue
+        if row["method"] == "ERM-Deep ([Z|X])":
+            # The paper uses this common unpenalized rule at lambda = 0.
+            penalty = 0.0
+        elif row["method"] == "CMI" and float(row["lambda"]) > 0:
+            penalty = round(float(row["lambda"]), 8)
+        else:
+            continue
+        rules.append({
+            "penalty": penalty, "threshold": float(row["threshold"]),
+            "cmi": float(row["cmi_yhat_z_given_y"]), "mi": float(row["mi_yhat_y"]),
+        })
+    return sorted(rules, key=lambda rule: rule["cmi"])
+
+
 def estimation_bias():
     grouped = defaultdict(list)
     path = ROOT / "reproduction/results/rr9t_cmi_batch_ablation/summary/penalty_bias.csv"
@@ -92,6 +113,7 @@ def build():
     return {
         "tasks": tasks, "scores": scores, "operational": operational,
         "adultBaselines": adult_baselines, "bias": estimation_bias(), "budgets": multiclass_budgets(),
+        "celebaRules": celeba_decision_rules(),
     }
 
 

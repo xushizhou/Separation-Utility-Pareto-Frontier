@@ -1,17 +1,24 @@
 // Saved vertex columns: penalty, validation CMI, validation MI, test CMI, test MI.
+export function mixtureAtBudget(vertices, budget) {
+  if (!vertices.length || budget < vertices[0][1]) return null;
+  const upper = vertices.findIndex(vertex => vertex[1] > budget);
+  const left = upper < 0 ? vertices.at(-1) : vertices[upper - 1];
+  if (upper < 0 || budget === left[1]) return { left, right: left, weight: 0 };
+  const right = vertices[upper];
+  return { left, right, weight: (budget - left[1]) / (right[1] - left[1]) };
+}
+
 // Interpolate on validation CMI within each split before averaging held-out metrics.
 export function atBudget(folds, budget) {
   let feasible = 0;
   let violation = 0;
   let utility = 0;
   for (const vertices of folds) {
-    if (budget < vertices[0][1]) continue;
-    const right = vertices.findIndex(vertex => vertex[1] > budget);
-    const left = right === -1 ? vertices.at(-1) : vertices[right - 1];
-    const next = right === -1 ? left : vertices[right];
-    const weight = right === -1 ? 0 : (budget - left[1]) / (next[1] - left[1]);
-    violation += left[3] + weight * (next[3] - left[3]);
-    utility += left[4] + weight * (next[4] - left[4]);
+    const mixture = mixtureAtBudget(vertices, budget);
+    if (!mixture) continue;
+    const { left, right, weight } = mixture;
+    violation += left[3] + weight * (right[3] - left[3]);
+    utility += left[4] + weight * (right[4] - left[4]);
     feasible++;
   }
   return feasible === 5

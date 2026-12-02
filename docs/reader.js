@@ -1,7 +1,8 @@
-import { atBudget, paperCurve } from "./frontier.js";
+import { atBudget, paperCurve } from "./frontier.js?v=4";
 
 import { byId, options, methodLabel, sourceRoot, svg, line, label, metric, scaleStep } from "./figure-utils.js";
 import { setupFindings } from "./findings.js";
+import { setupMixtures } from "./mixtures.js";
 
 const colors = ["var(--first-series)", "var(--second-series)"];
 const source = sourceRoot + "expected/results/manuscript_figures/tables/";
@@ -16,46 +17,6 @@ const datasets = {
 const methodOrder = ["CMI", "FairProjection", "FERMI", "Adversarial", "FairDRO", "FairDummy", "FR-Train", "InfoFair", "ExpGrad (soft mixture)"];
 const curveCache = new WeakMap();
 let results;
-
-function renderMix() {
-  const folds = results.tasks.Bank.deterministic.CMI.folds;
-  const a = folds[0].find(vertex => vertex[0] === 0.7);
-  const b = folds[0].find(vertex => vertex[0] === 0.4);
-  const input = byId("mix");
-  const weight = input.valueAsNumber / 100;
-  const v = a[1] + weight * (b[1] - a[1]);
-  const u = a[2] + weight * (b[2] - a[2]);
-  const chart = byId("mix-chart");
-  chart.replaceChildren();
-  const left = 44, right = 424, bottom = 142;
-  const X = value => left + (right - left) * value / 0.0002;
-  const Y = value => bottom - 101 * (value - 0.055) / 0.025;
-  label(chart, 3, 14, "Validation utility, MI (nats)", { "font-size": 12, fill: "var(--ink)" });
-  for (const tick of [0.06, 0.07, 0.08]) {
-    line(chart, left, Y(tick), right, Y(tick), "var(--fine-rule)", { "stroke-dasharray": "2 4" });
-    label(chart, left - 7, Y(tick) + 3, tick.toFixed(2), { "text-anchor": "end" });
-  }
-  for (const tick of [0, 0.0001, 0.0002]) {
-    line(chart, X(tick), bottom, X(tick), bottom + 4, "var(--muted)");
-    label(chart, X(tick), bottom + 17, String(tick), { "text-anchor": "middle" });
-  }
-  label(chart, (left + right) / 2, 182, "Validation separation violation, CMI (nats)", { "text-anchor": "middle", "font-size": 12, fill: "var(--ink)" });
-  line(chart, left, 27, left, bottom, "var(--muted)");
-  line(chart, left, bottom, right, bottom, "var(--muted)");
-  line(chart, X(v), Y(u), X(v), bottom, colors[0], { "stroke-dasharray": "3 3" });
-  line(chart, X(a[1]), Y(a[2]), X(b[1]), Y(b[2]), colors[0], { "stroke-width": 2 });
-  for (const [name, vertex] of [["A", a], ["B", b]]) {
-    const cx = X(vertex[1]), cy = Y(vertex[2]);
-    const endpoint = svg(chart, "circle", { cx, cy, r: 4.5, fill: "white", stroke: colors[0], "stroke-width": 1.6 });
-    svg(endpoint, "title", {}, "Rule " + name + " · CMI penalty weight " + vertex[0]);
-    label(chart, cx, cy - 10, name, { fill: "var(--ink)", "text-anchor": "middle", "font-size": 12 });
-  }
-  svg(chart, "circle", { cx: X(v), cy: Y(u), r: 5.5, fill: colors[0], stroke: "white", "stroke-width": 1.2 });
-  byId("mix-percent").value = input.value + "%";
-  byId("mix-cmi").textContent = metric(v);
-  byId("mix-mi").textContent = metric(u);
-  input.setAttribute("aria-valuetext", input.value + "% rule B, validation CMI " + metric(v) + " nats, utility " + metric(u) + " nats");
-}
 
 function currentMethods() {
   return results.tasks[byId("dataset").value][byId("policy").value];
@@ -179,7 +140,7 @@ function renderScores() {
 }
 
 async function load() {
-  const response = await fetch("results.json");
+  const response = await fetch("results.json?v=4");
   if (!response.ok) throw new Error("Reader data unavailable");
   results = await response.json();
   const params = new URLSearchParams(location.search);
@@ -187,13 +148,12 @@ async function load() {
   options(byId("score-dataset"), ["Adult", "COMPAS", "Bank", "CelebA"].map(key => [key, key]), "Adult");
   refreshMethods();
   refreshScoreMethods();
-  renderMix();
+  setupMixtures(results);
   setupFindings(results, params);
   for (const id of ["dataset", "policy", "method"]) byId(id).addEventListener("change", refreshMethods);
   byId("compare").addEventListener("change", renderExplorer);
   byId("show-candidates").addEventListener("change", renderExplorer);
   byId("budget").addEventListener("input", renderExplorer);
-  byId("mix").addEventListener("input", renderMix);
   byId("score-dataset").addEventListener("change", refreshScoreMethods);
   byId("score-method").addEventListener("change", renderScores);
   new ResizeObserver(renderExplorer).observe(byId("frontier-chart"));

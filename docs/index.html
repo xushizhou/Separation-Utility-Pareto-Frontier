@@ -3,39 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#fafafa">
   <meta name="author" content="Shizhou Xu">
   <meta name="description" content="Online supplement to Shizhou Xu’s TMLR paper on equalized odds and predictive utility, with interactive figures and reproducible experimental results.">
   <title>Separation-Utility Pareto Frontier | Online supplement</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script type="module" src="reader.js?v=3"></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script type="module" src="reader.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#article">Skip to article</a>
   <main id="article">
     <article class="manuscript" aria-labelledby="paper-title">
       <header>
-        <div class="running-head">
-          <span>Online supplement</span>
-          <span>Accepted for publication in <cite>Transactions on Machine Learning Research</cite></span>
-        </div>
-        <div class="title-block">
-          <h1 id="paper-title">Separation-Utility Pareto Frontier: <span>An <span class="title-term">Information-Theoretic</span> Characterization</span></h1>
-          <p class="author">Shizhou Xu</p>
-          <p class="affiliation">Department of Mathematics, University of California, Davis</p>
-          <ul class="resources" aria-label="Publication and research materials">
-            <li><a href="https://arxiv.org/abs/2602.04408">Preprint (arXiv:2602.04408)</a></li>
-            <li><a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/figures.pdf">Paper figures (PDF)</a></li>
-            <li><a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier">Code and data (GitHub)</a></li>
-          </ul>
-        </div>
+        <h1 id="paper-title">Separation-Utility Pareto Frontier: An Information-Theoretic Characterization</h1>
+        <p class="byline">Shizhou Xu · Department of Mathematics, University of California, Davis</p>
+        <p>Accepted for publication in <cite>Transactions on Machine Learning Research</cite>.</p>
+        <p class="scope"><strong>Interactive figures.</strong> Explore how mixing deterministic rules changes the attainable utility at a fairness budget. The experimental plots show the models trained in the paper, their validation-selected mixtures, and their held-out performance.</p>
+        <p class="resources"><a href="https://arxiv.org/abs/2602.04408">Preprint (arXiv:2602.04408)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/figures.pdf">Paper figures (PDF)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier">Code and data (GitHub)</a></p>
       </header>
 
-      <p class="introduction">How much information about the true outcome can a prediction retain at a given equalized-odds budget? The figures below illustrate the population result and let readers inspect the trained models, validation-selected mixtures, and held-out estimates reported in the paper.</p>
-
       <nav class="contents" aria-label="Contents">
-        <a href="#paper">Population frontier</a>
+        <a href="#paper">Frontier construction</a>
         <a href="#findings">Experimental findings</a>
         <a href="#explorer">Mixture curves</a>
         <a href="#scores">Labels and scores</a>
@@ -46,33 +35,36 @@
       <noscript><p>The figures are interactive with JavaScript enabled. A <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/figures.pdf">PDF of the paper figures</a> is also available.</p></noscript>
 
       <section class="paper-section" id="paper" aria-labelledby="theory-title">
-        <h2 id="theory-title">Population frontier</h2>
-        <p>Let <i>U</i> denote the reported prediction, <i>Y</i> the true label, and <i>Z</i> the sensitive attribute. Separation violation <i>v</i> and predictive utility <i>u</i> are measured in nats.</p>
-        <div class="equation">
-          <math aria-label="v of U equals the conditional mutual information between U and Z given Y">
-            <mrow><mi>v</mi><mo>(</mo><mi>U</mi><mo>)</mo><mo>=</mo><mi>I</mi><mo>(</mo><mi>U</mi><mo>;</mo><mi>Z</mi><mo>∣</mo><mi>Y</mi><mo>)</mo><mo>,</mo></mrow>
-          </math>
-          <math aria-label="u of U equals the mutual information between U and Y">
-            <mrow><mi>u</mi><mo>(</mo><mi>U</mi><mo>)</mo><mo>=</mo><mi>I</mi><mo>(</mo><mi>U</mi><mo>;</mo><mi>Y</mi><mo>)</mo><mo>.</mo></mrow>
-          </math>
-        </div>
-        <p>Zero violation means equalized odds. Under <em>revealed randomization</em>, the predictor chooses a rule independently of the example and reports the chosen rule alongside its prediction. The resulting frontier is the concave closure of the deterministic frontier. Mixing at most two deterministic rules can approach any point on it. Some budgets already admit an optimal deterministic rule.</p>
-
+        <h2 id="theory-title">Constructing the frontier from deterministic rules</h2>
+        <p>On the first CelebA validation split, 11 deterministic rules predict whether a face is smiling. Utility measures the information a prediction retains about the true smile label. The fairness budget limits its conditional mutual information (CMI) with gender given that label. Four rules from the CMI penalty sweep form the frontier vertices. Select a diamond or move the budget slider to see which rules generate that point.</p>
         <figure class="paper-figure" aria-labelledby="mix-title">
-          <div class="mix-body">
-            <svg id="mix-chart" viewBox="0 0 450 188" role="img" aria-label="Validation utility and separation violation of a mixture of two Bank decision rules"></svg>
+          <div class="mix-controls">
             <div class="figure-settings">
-              <div class="range-label"><label for="mix">Probability of rule B</label><output id="mix-percent" for="mix">50%</output></div>
-              <input id="mix" type="range" min="0" max="100" step="1" value="50">
-              <dl class="estimates">
-                <div><dt>Validation CMI</dt><dd><span id="mix-cmi">…</span> nats</dd></div>
-                <div><dt>Validation MI</dt><dd><span id="mix-mi">…</span> nats</dd></div>
-              </dl>
+              <div class="range-label"><label for="mix-budget">Validation CMI budget</label><output id="mix-budget-value" for="mix-budget"></output></div>
+              <input id="mix-budget" type="range" min="0" step="1" aria-describedby="mix-caption">
             </div>
+            <fieldset class="examples"><legend>Example frontier points (budget in nats)</legend><div id="mix-presets"></div></fieldset>
           </div>
-          <figcaption><strong>Figure S1.</strong> <span id="mix-title">Revealed mixtures of two Bank decision rules.</span> Rules A and B have CMI penalty weights of 0.7 and 0.4. The filled point gives their mixture on the first validation split at the selected probability of B. <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/expected/results/manuscript_figures/tables/validation_closure_vertices.csv">Mixture vertices (CSV)</a>.</figcaption>
+          <p id="mix-construction" aria-live="polite" aria-atomic="true"></p>
+          <svg id="mix-chart" role="group" aria-labelledby="mix-title" aria-describedby="mix-caption"></svg>
+          <ul class="mix-legend" aria-label="Frontier plot legend">
+            <li><i class="key-rule"></i>Deterministic rule</li>
+            <li><i class="key-single"></i>Best single rule</li>
+            <li><i class="key-frontier"></i>Revealed-mixture frontier</li>
+            <li><i class="key-point"></i>Example mixture</li>
+          </ul>
+          <div class="table-scroll mix-table">
+            <table class="readout">
+              <caption>Deterministic rules at the selected budget</caption>
+              <thead><tr><th scope="col">Rule and training penalty</th><th scope="col">Score threshold</th><th scope="col">Selection probability</th><th scope="col">Validation CMI (nats)</th><th scope="col">Validation MI (nats)</th></tr></thead>
+              <tbody id="mix-rules"></tbody><tfoot id="mix-total"></tfoot>
+            </table>
+          </div>
+          <p id="mix-comparison"></p>
+          <figcaption id="mix-caption"><strong id="mix-title">Figure S1. The CelebA validation frontier.</strong> The dashed steps give the best single-rule utility at each budget. Each diamond lies on a different segment. The two rules at its ends are chosen with the probabilities shown below, and the choice is reported with the prediction. Both CMI and utility are weighted averages of the two rules’ values. <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/results/rr9t_revision/CelebA/results.csv">Trained rules (CSV)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/expected/results/manuscript_figures/tables/validation_closure_vertices.csv">Frontier vertices (CSV)</a>.</figcaption>
         </figure>
-        <details class="method-note"><summary>Strict trade-offs and bounded statistical queries</summary>
+        <details class="method-note"><summary>Population frontier and statistical guarantees</summary>
+          <p>For the reported prediction <i>U</i>, <i>Y</i> denotes the true label and <i>Z</i> the sensitive attribute. Zero CMI gives equalized odds. Under revealed randomization, the choice of rule is independent of the example and is reported with the prediction. The population frontier is the concave closure of the deterministic frontier. Every point on it can be approached by mixing at most two rules. A single rule is optimal at some budgets.</p>
           <p>Suppose the features <i>X</i> and group membership <i>Z</i> are conditionally independent given <i>Y</i>, and the product of the label and group marginals is absolutely continuous with respect to their joint law. Then any utility gain over the best predictor using <i>X</i> alone requires positive separation violation.</p>
           <p>At violation <i>v</i>, the mean over labels of the absolute conditional covariance is at most √(2<i>v</i>) for every pair of queries of the prediction and group membership that are bounded in magnitude by one and centered given the true label.</p>
         </details>
