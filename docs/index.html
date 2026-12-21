@@ -17,10 +17,10 @@
     <article class="manuscript" aria-labelledby="paper-title">
       <header>
         <h1 id="paper-title">Separation-Utility Pareto Frontier: An Information-Theoretic Characterization</h1>
-        <p class="byline">Shizhou Xu · Department of Mathematics, University of California, Davis</p>
+        <p class="byline">Shizhou Xu · SLAC National Accelerator Laboratory, Stanford University</p>
         <p>Accepted for publication in <cite>Transactions on Machine Learning Research</cite>.</p>
         <p class="scope"><strong>Interactive figures.</strong> Explore how mixing deterministic rules changes the attainable utility at a fairness budget. The experimental plots show the models trained in the paper, their validation-selected mixtures, and their held-out performance.</p>
-        <p class="resources"><a href="https://arxiv.org/abs/2602.04408">Preprint (arXiv:2602.04408)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/figures.pdf">Paper figures (PDF)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier">Code and data (GitHub)</a></p>
+        <p class="resources"><a href="https://openreview.net/forum?id=Vtulf3SPT3">Paper (OpenReview)</a> · <a href="https://arxiv.org/abs/2602.04408">Preprint (arXiv:2602.04408)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/figures.pdf">Paper figures (PDF)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier">Code and data (GitHub)</a></p>
       </header>
 
       <nav class="contents" aria-label="Contents">
@@ -36,7 +36,7 @@
 
       <section class="paper-section" id="paper" aria-labelledby="theory-title">
         <h2 id="theory-title">Constructing the frontier from deterministic rules</h2>
-        <p>On the first CelebA validation split, 11 deterministic rules predict whether a face is smiling. Utility measures the information a prediction retains about the true smile label. The fairness budget limits its conditional mutual information (CMI) with gender given that label. Four rules from the CMI penalty sweep form the frontier vertices. Select a diamond or move the budget slider to see which rules generate that point.</p>
+        <p>On the first CelebA validation split, 11 deterministic rules predict whether a face is smiling. Utility measures the information a prediction retains about the true smile label. The fairness budget limits its conditional mutual information (CMI) with gender given that label. Four rules from the CMI penalty sweep form the frontier vertices. Select a diamond to see a mixture or a vertex to see a single rule. Move the slider to explore other budgets.</p>
         <figure class="paper-figure" aria-labelledby="mix-title">
           <div class="mix-controls">
             <div class="figure-settings">
@@ -61,7 +61,7 @@
             </table>
           </div>
           <p id="mix-comparison"></p>
-          <figcaption id="mix-caption"><strong id="mix-title">Figure S1. The CelebA validation frontier.</strong> The dashed steps give the best single-rule utility at each budget. Each diamond lies on a different segment. The two rules at its ends are chosen with the probabilities shown below, and the choice is reported with the prediction. Both CMI and utility are weighted averages of the two rules’ values. <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/results/rr9t_revision/CelebA/results.csv">Trained rules (CSV)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/expected/results/manuscript_figures/tables/validation_closure_vertices.csv">Frontier vertices (CSV)</a>.</figcaption>
+          <figcaption id="mix-caption"><strong id="mix-title">Figure S1. The CelebA validation frontier.</strong> The dashed steps show the best utility a single rule can attain at each budget. Each diamond represents a mixture of the two rules at the ends of its segment. The predictor chooses a rule independently of the image and reports its choice with the prediction. Both CMI and utility are weighted averages, with weights given in the table. <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/results/rr9t_revision/CelebA/results.csv">Trained rules (CSV)</a> · <a href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/blob/main/reproduction/expected/results/manuscript_figures/tables/validation_closure_vertices.csv">Frontier vertices (CSV)</a>.</figcaption>
         </figure>
         <details class="method-note"><summary>Population frontier and statistical guarantees</summary>
           <p>For the reported prediction <i>U</i>, <i>Y</i> denotes the true label and <i>Z</i> the sensitive attribute. Zero CMI gives equalized odds. Under revealed randomization, the choice of rule is independent of the example and is reported with the prediction. The population frontier is the concave closure of the deterministic frontier. Every point on it can be approached by mixing at most two rules. A single rule is optimal at some budgets.</p>
@@ -91,7 +91,7 @@
 
       <section class="paper-section" id="explorer" aria-labelledby="explorer-title">
         <h2 id="explorer-title">Validation-selected mixture curves</h2>
-        <p>The curves in Section 4 of the paper describe the models trained in each method’s parameter sweep and their revealed mixtures. Within each split, the validation data determine the mixture at a given fairness budget. Figure S3 shows the utility and violation of that choice on held-out test data. The adjustable budget therefore constrains validation CMI, and test CMI can exceed it.</p>
+        <p>The curves in Section 4 show the trade-offs observed among each method’s trained models and their revealed mixtures. At each budget, we use validation data to choose up to two models and their mixing weights within each split. Figure S3 shows mean test utility and CMI. The budget applies to validation CMI, so test CMI can exceed it.</p>
 
         <figure class="paper-figure" aria-labelledby="chart-title">
           <div class="controls">
@@ -122,14 +122,15 @@
           <figcaption><strong>Figure S3.</strong> <span id="chart-title">Held-out separation–utility curves.</span> Each line joins mean test coordinates across five outer splits. Filled markers identify the selected budget when all five splits are feasible. Open circles, when shown, represent individual trained parameter settings averaged across splits. <a id="source-data" href="https://github.com/xushizhou/Separation-Utility-Pareto-Frontier/tree/main/reproduction/expected/results/manuscript_figures/tables">Plot coordinates (CSV)</a>.</figcaption>
         </figure>
         <details class="method-note"><summary>Validation and plotting protocol</summary>
-          <p>For each method, the experiment uses the upper envelope of validation utility to choose a revealed mixture of up to two trained candidates under the validation CMI budget. The construction includes the shared zero-penalty endpoint for methods that use it. Lines follow validation-budget order. The horizontal axis is linear near zero and logarithmic for larger values. The budget slider includes zero and then uses logarithmic steps.</p>
+          <p>For each method, we form the upper concave envelope of the validation points. Methods that share the unpenalized ERM-Deep (<i>X</i>, <i>Z</i>) model retain it as a vertex even when it lies below this envelope. Interpolating between adjacent vertices can therefore produce a drop in utility near the ERM point (Section 4.1, footnote 3).</p>
+          <p>Lines follow validation-budget order. The horizontal axis is approximately linear near zero and logarithmic for larger values. The budget slider includes zero and then uses logarithmic steps.</p>
           <p>For sampled labels, the quantities are computed in expectation from the class probabilities. For decision rules, the displayed methods use thresholded or argmax predictions.</p>
         </details>
       </section>
 
       <section class="paper-section" id="scores" aria-labelledby="scores-title">
         <h2 id="scores-title">Sampled labels and posterior scores</h2>
-        <p>The soft-count estimator averages predicted class probabilities within each label–group cell. Two groups can have the same mean probability within a true class while differing in the distribution of their scores. On Adult, the selected CMI policies have mean sampled-label CMI of 0.000658 nats and mean binned-score CMI of 0.043599 nats.</p>
+        <p>The soft-count estimator averages predicted class probabilities within each label–group cell. Two groups can have the same mean probability within a true class while differing in the distribution of their scores. As a result, a sampled label can have very low CMI even when the binned scores have much higher CMI.</p>
 
         <figure class="paper-figure" aria-labelledby="score-caption">
           <div class="controls score-controls">

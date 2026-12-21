@@ -39,8 +39,8 @@ function adult(data, method) {
   const xz = data.adultBaselines["ERM-Deep ([Z|X])"];
   return {
     x: violation, y: utility, source: tables + "Adult_plot_points.csv",
-    note: "The baseline using age and education reached 0.0197 nats of utility. Adding gender raised utility to 0.0285 nats, with positive separation violation. The plotted sweeps illustrate the trade-off among the fitted models.",
-    protocol: sweepProtocol + " The horizontal reference marks the utility of the fitted features-only baseline. All four income–gender cells were observed. The estimated feature–group CMI given income was 0.0086 nats.",
+    note: "Adding gender to age and education increased mean test utility from 0.0197 to 0.0285 nats. CMI rose from 0.000023 to 0.0162 nats.",
+    protocol: sweepProtocol + " The dashed horizontal line marks the age-and-education baseline. Section 4.2.3 relates this comparison to Theorem 2.8.",
     series: [sweep(method, data.tasks.Adult.randomized[method].candidates),
       { name: "ERM (X only)", points: [x], reference: true }, { name: "ERM (X and Z)", points: [xz] }],
     initial: [2, 0],
@@ -68,8 +68,8 @@ function stability(data, comparison) {
   const names = comparison === "both" ? ["CMI", "Adversarial", "InfoFair"] : ["CMI", comparison];
   return {
     x: violation, y: utility, source: tables + "CelebA_plot_points.csv",
-    note: "On fixed image embeddings, stronger penalties sometimes led back to larger violations. The direct CMI sweep traced a smoother path, although it too lost utility at its strongest penalties.",
-    protocol: sweepProtocol + " Adversarial-style uses a learned discriminator. InfoFair-style uses a conditional variational proxy.",
+    note: "On CelebA, stronger penalties sometimes increased test CMI. The direct CMI penalty produced a smoother curve, though utility fell sharply at the largest penalty weights.",
+    protocol: sweepProtocol + " All methods use the same fixed ResNet18 image embeddings (Figure 2).",
     series: names.map(name => sweep(name, data.tasks.CelebA.randomized[name].candidates)),
   };
 }
@@ -98,9 +98,9 @@ function multiclass(data, scheme) {
   return {
     x: "Validation CMI budget (nats)", y: utility, ticks: [0.001, 0.0025, 0.005],
     source: "expected/results/rr9t_baseline_batch_ablation/summary/validation_selected.csv",
-    note: "The task has 20 occupation classes and nine racial groups. At a validation budget of 0.001 nats, CMI retained " +
-      number(series[0].points[0][1]) + " nats of occupation information, compared with " + number(series[1].points[0][1]) + " for the adversarial baseline.",
-    protocol: "Within each fold, validation accuracy chooses a sampled-label policy satisfying the CMI budget. Points give mean test mutual information over feasible folds. Lines join the three evaluated budgets.",
+    note: "ACSOccupation-Large has 20 occupation classes and nine racial groups. At a validation CMI budget of 0.001 nats, the CMI model had the highest mean test utility of the three methods (" +
+      number(series[0].points[0][1]) + " nats). At 0.005 nats, both baselines had higher utility.",
+    protocol: "In each fold, we select the model with the highest validation mutual information among those that meet the validation CMI budget. Points show mean test mutual information over feasible folds (Table 16).",
     series,
   };
 }
